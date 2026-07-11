@@ -1,0 +1,10 @@
+{
+  "IC_mean": 0.008547,
+  "IC_std": 0.230604,
+  "ICIR": 0.0371,
+  "Rank_IC_mean": -0.003218,
+  "Rank_IC_std": 0.231955,
+  "Rank_ICIR": -0.0139,
+  "IC_positive_ratio": 0.5247,
+  "n_days": 223
+}

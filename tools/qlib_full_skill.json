@@ -1,0 +1,112 @@
+{
+  "name": "qlib-full",
+  "description": "Qlib量化投资平台完整技能集",
+  "version": "1.0.0",
+  "categories": [
+    "quantitative-finance",
+    "machine-learning",
+    "investment-research",
+    "backtesting"
+  ],
+  "modules": {
+    "data": {
+      "description": "数据访问和处理模块",
+      "functions": [
+        {
+          "name": "D.instruments",
+          "signature": "D.instruments(market, filter_pipe=None, start_time=None, end_time=None)",
+          "description": "获取证券列表",
+          "example": "instruments = D.instruments('csi300')"
+        },
+        {
+          "name": "D.features",
+          "signature": "D.features(instruments, fields, start_time, end_time, freq='day')",
+          "description": "获取特征数据",
+          "example": "features = D.features(instruments, ['$close', 'Ref($close, 1)'], '2020-01-01', '2021-01-01')"
+        },
+        {
+          "name": "D.calendar",
+          "signature": "D.calendar(freq='day', start_time=None, end_time=None)",
+          "description": "获取交易日历",
+          "example": "calendar = D.calendar(start_time='2020-01-01', end_time='2021-01-01')"
+        }
+      ]
+    },
+    "workflow": {
+      "description": "实验管理和记录模块",
+      "functions": [
+        {
+          "name": "R.start",
+          "signature": "R.start(experiment_name, recorder_name=None, resume=False)",
+          "description": "启动实验上下文管理器",
+          "example": "with R.start(experiment_name='my_exp'): model.fit(dataset)"
+        },
+        {
+          "name": "R.log_params",
+          "signature": "R.log_params(**kwargs)",
+          "description": "记录参数",
+          "example": "R.log_params(learning_rate=0.01, n_estimators=100)"
+        },
+        {
+          "name": "R.log_metrics",
+          "signature": "R.log_metrics(step=None, **kwargs)",
+          "description": "记录指标",
+          "example": "R.log_metrics(accuracy=0.85, step=1)"
+        },
+        {
+          "name": "R.save_objects",
+          "signature": "R.save_objects(local_path=None, artifact_path=None, **kwargs)",
+          "description": "保存对象到实验记录",
+          "example": "R.save_objects(**{'model.pkl': model})"
+        },
+        {
+          "name": "R.load_object",
+          "signature": "R.load_object(name)",
+          "description": "从实验记录加载对象",
+          "example": "model = R.load_object('model.pkl')"
+        }
+      ]
+    },
+    "core": {
+      "description": "核心功能模块",
+      "functions": [
+        {
+          "name": "qlib.init",
+          "signature": "qlib.init(provider_uri='~/.qlib/qlib_data/cn_data', region='cn', freq='day', ...)",
+          "description": "初始化Qlib",
+          "example": "qlib.init(provider_uri='~/.qlib/qlib_data/cn_data', region='cn')"
+        },
+        {
+          "name": "init_from_yaml_conf",
+          "signature": "init_from_yaml_conf(conf_path, **kwargs)",
+          "description": "从YAML配置文件初始化Qlib",
+          "example": "init_from_yaml_conf('config.yaml')"
+        }
+      ]
+    }
+  },
+  "common_workflows": [
+    {
+      "name": "完整建模流程",
+      "steps": [
+        "qlib.init()",
+        "准备数据集(D.instruments和D.features)",
+        "选择并配置模型",
+        "with R.start():",
+        "  - 训练模型",
+        "  - 记录参数和指标",
+        "  - 保存模型",
+        "生成预测",
+        "运行回测",
+        "分析结果"
+      ]
+    }
+  ],
+  "tips": [
+    "始终在使用Qlib功能前调用qlib.init()",
+    "使用R.start()上下文管理器来记录实验",
+    "数据路径配置需与实际数据存放位置一致",
+    "可使用预定义的数据集处理器如Alpha158",
+    "注意pandas版本兼容性问题"
+  ]
+}

@@ -1,0 +1,781 @@
+# ============================================================
+# 多模型量化基准测试配置文件（矩阵版）
+# 一次运行跑完 (模型 × 因子库) 矩阵。每个 (模型, 因子库) 组合独立训练/回测，
+# 缓存到 cache/{model}_{factor}_pred{N}d/。
+#
+# 因子库切换由 factor_libraries 段定义；模型维度（d_feat/input_dim）由
+# model_runner.apply_factor_lib_overrides 按因子库自动注入，无需手动改模型参数。
+#   - SFM/HIST/IGMTF/TCTS: d_feat = factor_lib.d_feat（158 / 240）
+#   - MLP: input_dim = factor_lib.mlp_input_dim（157 / 239）
+#   - TS 模型 (LSTM/GRU/ALSTM/GATs/TRA): FilterCol 选 20 个 Alpha158 列，两库不变
+#   - 树/线性: 自适应，无需改
+# ============================================================
+
+global:
+  provider_uri: "qlib/qlib_data/cn_data"           # 相对项目根目录
+  instruments_db: "c:/sqlite/qlib.db"              # 自定义股票池数据库
+  instruments_table: "全部自选评分已选持仓股票"      # 读取股票池的表名
+  benchmark: "SH000300"
+  use_gpu: true                                     # 是否使用 GPU 加速
+  cache_dir: "cache"                                # 中间结果缓存目录（相对 todo/）
+  visualize: true                                   # 是否可视化各组合性能对比
+
+# ── 模型集中控制面板（矩阵维度之一）──────────────
+# factors: 该模型要跑的因子库列表。enabled=false 整体跳过。
+model_controls:
+  # ── Phase B 全量：15 模型 × 2 因子库，force_retrain=false 可断点续跑 ──
+  # ── 本次运行：8 模型 × 2 因子库 = 16 组 ──
+  lightgbm:        { enabled: true,  force_retrain: false, pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  xgboost:         { enabled: true,  force_retrain: false, pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  catboost:        { enabled: true,  force_retrain: false, pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  linear:          { enabled: true,  force_retrain: false, pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  lstm:            { enabled: true,  force_retrain: false, pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  alstm:           { enabled: true,  force_retrain: false, pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  mlp:             { enabled: true,  force_retrain: true,  pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  double_ensemble: { enabled: true,  force_retrain: false, pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  # ── 以下模型本次跳过，以后有时间再处理 ──
+  gru:             { enabled: false, force_retrain: false, pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  sfm:             { enabled: false, force_retrain: false, pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  tra:             { enabled: false, force_retrain: false, pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  hist:            { enabled: false, force_retrain: false, pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  igmtf:           { enabled: false, force_retrain: false, pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  tcts:            { enabled: false, force_retrain: false, pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  gats:            { enabled: false, force_retrain: false, pred_days: 5, factors: ["Alpha158", "Alpha158_101"] }
+  adarnn:          { enabled: false }
+
+# ── 因子库定义（矩阵维度之二）────────────────────
+# 每个 (模型, 因子库) 组合独立运行。factor_key 即此处的 dict key，
+# 直接用作缓存目录名 {model}_{factor_key}_pred{N}d/。
+factor_libraries:
+  Alpha158:
+    handler_class: MyAlpha158
+    handler_module: todo.src.handlers.my_alpha
+    n_features: 158
+    d_feat: 158              # SFM / HIST / IGMTF / TCTS
+    mlp_input_dim: 157       # DNNModelPytorch（158 - DropCol VWAP0）
+    extra_infer_processors: []           # Alpha158 无需额外处理
+
+  Alpha158_101:
+    handler_class: MyAlpha158_101
+    handler_module: todo.src.handlers.my_alpha158_101
+    n_features: 240          # 158 Alpha158 + 82 WorldQuant Alpha101
+    d_feat: 240
+    mlp_input_dim: 239       # 240 - DropCol VWAP0
+    # Alpha101 条件分支因子（ALPHA021/ALPHA046 等）会产生极端值 → MLP 发散
+    # 自动合并进非树模型的 infer_processors（按 class 去重）
+    extra_infer_processors:
+      - class: RobustZScoreNorm
+        kwargs: { fields_group: feature, clip_outlier: true }
+
+# 通用数据集参数（handler 已移至 factor_libraries；此处仅保留 kwargs 与 segments）
+common_data:
+  handler_kwargs:
+    start_time: "2015-01-01"
+    end_time: "2026-6-18"
+    # instruments 与 pred_days 由程序按 (模型, 因子库) 动态注入
+  segments:
+    train: ["2015-01-01", "2024-06-29"]
+    valid: ["2024-06-30", "2025-06-30"]
+    test:  ["2025-07-01", "2026-06-18"]
+
+# 通用回测参数
+common_backtest:
+  start_time: "2025-07-01"
+  end_time: "2026-06-18"
+  account: 1000000
+  topk: 50
+  n_drop: 5
+  exchange_kwargs:
+    limit_threshold: 0.095
+    deal_price: close
+    open_cost: 0.0005
+    close_cost: 0.0015
+    min_cost: 5
+
+# ============================================================
+# 各模型配置
+# 注：d_feat / input_dim 的值会被 apply_factor_lib_overrides 按因子库自动覆盖，
+#     此处保留 Alpha158 默认值即可。
+# ============================================================
+models:
+  # ── 树模型 ─────────────────────────────────────
+  lightgbm:
+    name: "LightGBM"
+    model:
+      class: LGBModel
+      module_path: qlib.contrib.model.gbdt
+      kwargs:
+        loss: mse
+        colsample_bytree: 0.8879
+        learning_rate: 0.0421
+        subsample: 0.8789
+        lambda_l1: 205.6999
+        lambda_l2: 580.9768
+        max_depth: 8
+        num_leaves: 210
+        num_threads: 8
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset
+
+  xgboost:
+    name: "XGBoost"
+    model:
+      class: XGBModel
+      module_path: qlib.contrib.model.xgboost
+      kwargs:
+        eval_metric: rmse
+        colsample_bytree: 0.8879
+        eta: 0.0421
+        max_depth: 8
+        n_estimators: 647
+        subsample: 0.8789
+        nthread: 20
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset
+
+  catboost:
+    name: "CatBoost"
+    model:
+      class: CatBoostModel
+      module_path: qlib.contrib.model.catboost_model
+      kwargs:
+        loss: RMSE
+        learning_rate: 0.0421
+        subsample: 0.8789
+        max_depth: 6
+        num_leaves: 100
+        thread_count: 20
+        grow_policy: Lossguide
+        bootstrap_type: Poisson
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset
+
+  # ── 线性模型 ─────────────────────────────────────
+  linear:
+    name: "Linear"
+    model:
+      class: LinearModel
+      module_path: qlib.contrib.model.linear
+      kwargs:
+        estimator: ols
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset
+      extra_handler_kwargs:
+        infer_processors:
+          - class: RobustZScoreNorm
+            kwargs:
+              fields_group: feature
+              clip_outlier: true
+          - class: Fillna
+            kwargs:
+              fields_group: feature
+        learn_processors:
+          - class: DropnaLabel
+          - class: CSRankNorm
+            kwargs:
+              fields_group: label
+
+  # ── 深度学习模型 (TSDatasetH) ──────────────────
+  # LSTM/GRU/ALSTM/GATs 使用 FilterCol 只保留 20 个 Alpha158 因子，
+  # 切换因子库时 col_list 不变（仍只用 Alpha158 那 20 个）。
+  lstm:
+    name: "LSTM"
+    model:
+      class: LSTM
+      module_path: qlib.contrib.model.pytorch_lstm_ts
+      kwargs:
+        d_feat: 20
+        hidden_size: 64
+        num_layers: 2
+        dropout: 0.0
+        n_epochs: 200
+        lr: 0.001
+        early_stop: 10
+        batch_size: 800
+        metric: loss
+        loss: mse
+        n_jobs: 20
+        GPU: 0
+    dataset:
+      class: TSDatasetH
+      module_path: qlib.data.dataset
+      step_len: 20
+      extra_handler_kwargs:
+        infer_processors:
+          - class: FilterCol
+            kwargs:
+              fields_group: feature
+              col_list:
+                - RESI5
+                - WVMA5
+                - RSQR5
+                - KLEN
+                - RSQR10
+                - CORR5
+                - CORD5
+                - CORR10
+                - ROC60
+                - RESI10
+                - VSTD5
+                - RSQR60
+                - CORR60
+                - WVMA60
+                - STD5
+                - RSQR20
+                - CORD60
+                - CORD10
+                - CORR20
+                - KLOW
+          - class: RobustZScoreNorm
+            kwargs:
+              fields_group: feature
+              clip_outlier: true
+          - class: Fillna
+            kwargs:
+              fields_group: feature
+        learn_processors:
+          - class: DropnaLabel
+          - class: CSRankNorm
+            kwargs:
+              fields_group: label
+
+  gru:
+    name: "GRU"
+    model:
+      class: GRU
+      module_path: qlib.contrib.model.pytorch_gru_ts
+      kwargs:
+        d_feat: 20
+        hidden_size: 64
+        num_layers: 2
+        dropout: 0.0
+        n_epochs: 200
+        lr: 0.0002
+        early_stop: 10
+        batch_size: 800
+        metric: loss
+        loss: mse
+        n_jobs: 20
+        GPU: 0
+    dataset:
+      class: TSDatasetH
+      module_path: qlib.data.dataset
+      step_len: 20
+      extra_handler_kwargs:
+        infer_processors:
+          - class: FilterCol
+            kwargs:
+              fields_group: feature
+              col_list:
+                - RESI5
+                - WVMA5
+                - RSQR5
+                - KLEN
+                - RSQR10
+                - CORR5
+                - CORD5
+                - CORR10
+                - ROC60
+                - RESI10
+                - VSTD5
+                - RSQR60
+                - CORR60
+                - WVMA60
+                - STD5
+                - RSQR20
+                - CORD60
+                - CORD10
+                - CORR20
+                - KLOW
+          - class: RobustZScoreNorm
+            kwargs:
+              fields_group: feature
+              clip_outlier: true
+          - class: Fillna
+            kwargs:
+              fields_group: feature
+        learn_processors:
+          - class: DropnaLabel
+          - class: CSRankNorm
+            kwargs:
+              fields_group: label
+
+  alstm:
+    name: "ALSTM"
+    model:
+      class: ALSTM
+      module_path: qlib.contrib.model.pytorch_alstm_ts
+      kwargs:
+        d_feat: 20
+        hidden_size: 64
+        num_layers: 2
+        dropout: 0.0
+        n_epochs: 200
+        lr: 0.001
+        early_stop: 10
+        batch_size: 800
+        metric: loss
+        loss: mse
+        n_jobs: 20
+        GPU: 0
+        rnn_type: GRU
+    dataset:
+      class: TSDatasetH
+      module_path: qlib.data.dataset
+      step_len: 20
+      extra_handler_kwargs:
+        infer_processors:
+          - class: FilterCol
+            kwargs:
+              fields_group: feature
+              col_list:
+                - RESI5
+                - WVMA5
+                - RSQR5
+                - KLEN
+                - RSQR10
+                - CORR5
+                - CORD5
+                - CORR10
+                - ROC60
+                - RESI10
+                - VSTD5
+                - RSQR60
+                - CORR60
+                - WVMA60
+                - STD5
+                - RSQR20
+                - CORD60
+                - CORD10
+                - CORR20
+                - KLOW
+          - class: RobustZScoreNorm
+            kwargs:
+              fields_group: feature
+              clip_outlier: true
+          - class: Fillna
+            kwargs:
+              fields_group: feature
+        learn_processors:
+          - class: DropnaLabel
+          - class: CSRankNorm
+            kwargs:
+              fields_group: label
+
+  sfm:
+    name: "SFM"
+    model:
+      class: SFM
+      module_path: qlib.contrib.model.pytorch_sfm
+      kwargs:
+        # d_feat 由 apply_factor_lib_overrides 按因子库注入（158 / 240）
+        d_feat: 158
+        hidden_size: 64
+        output_dim: 32
+        freq_dim: 25
+        dropout_W: 0.5
+        dropout_U: 0.5
+        n_epochs: 20
+        lr: 0.001
+        batch_size: 1600
+        early_stop: 20
+        eval_steps: 5
+        loss: mse
+        optimizer: adam
+        GPU: 0
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset
+      extra_handler_kwargs:
+        infer_processors:
+          - class: RobustZScoreNorm
+            kwargs:
+              fields_group: feature
+              clip_outlier: true
+          - class: Fillna
+            kwargs:
+              fields_group: feature
+        learn_processors:
+          - class: DropnaLabel
+          - class: CSRankNorm
+            kwargs:
+              fields_group: label
+
+  # ── MLP ─────────────────────────────────────────
+  mlp:
+    name: "MLP"
+    model:
+      class: DNNModelPytorch
+      module_path: qlib.contrib.model.pytorch_nn
+      kwargs:
+        loss: mse
+        lr: 0.002
+        optimizer: adam
+        max_steps: 8000
+        batch_size: 8192
+        GPU: 0
+        weight_decay: 0.0002
+        pt_model_kwargs:
+          # input_dim 由 apply_factor_lib_overrides 按因子库注入（157 / 239）
+          input_dim: 157
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset
+      extra_handler_kwargs:
+        infer_processors:
+          - class: DropCol
+            kwargs:
+              col_list: ["VWAP0"]
+          - class: CSZFillna
+            kwargs:
+              fields_group: feature
+        learn_processors:
+          - class: DropCol
+            kwargs:
+              col_list: ["VWAP0"]
+          - class: RobustZScoreNorm
+            kwargs:
+              fields_group: feature
+              clip_outlier: true
+          - class: DropnaProcessor
+            kwargs:
+              fields_group: feature
+          - class: DropnaLabel
+          - class: CSZScoreNorm
+            kwargs:
+              fields_group: label
+        process_type: independent
+
+  # ── 集成模型 ─────────────────────────────────────
+  double_ensemble:
+    name: "DoubleEnsemble"
+    model:
+      class: DEnsembleModel
+      module_path: qlib.contrib.model.double_ensemble
+      kwargs:
+        base_model: gbm
+        loss: mse
+        num_models: 3
+        enable_sr: True
+        enable_fs: True
+        alpha1: 1
+        alpha2: 1
+        bins_sr: 10
+        bins_fs: 5
+        decay: 0.5
+        sample_ratios: [0.8, 0.7, 0.6, 0.5, 0.4]
+        sub_weights: [1, 1, 1]
+        epochs: 28
+        colsample_bytree: 0.8879
+        learning_rate: 0.2
+        subsample: 0.8789
+        lambda_l1: 205.6999
+        lambda_l2: 580.9768
+        max_depth: 8
+        num_leaves: 210
+        num_threads: 20
+        verbosity: -1
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset
+
+  # ── TRA ─────────────────────────────────────────
+  tra:
+    name: "TRA"
+    model:
+      class: TRAModel
+      module_path: qlib.contrib.model.pytorch_tra
+      kwargs:
+        tra_config:
+          num_states: 3
+          hidden_size: 32
+          num_layers: 1
+          dropout: 0.0
+          tau: 1.0
+          src_info: LR_TPE
+        model_config:
+          input_size: 20
+          hidden_size: 64
+          num_layers: 2
+          rnn_arch: LSTM
+          use_attn: True
+          dropout: 0.0
+        model_type: RNN
+        lr: 0.001
+        n_epochs: 100
+        early_stop: 20
+        lamb: 1.0
+        rho: 0.99
+        alpha: 0.5
+        transport_method: router
+        memory_mode: sample
+        pretrain: True
+        eval_train: False
+        eval_test: True
+        seed: 0
+    dataset:
+      class: MTSDatasetH
+      module_path: qlib.contrib.data.dataset
+      step_len: 60
+      extra_handler_kwargs:
+        infer_processors:
+          - class: FilterCol
+            kwargs:
+              fields_group: feature
+              col_list:
+                - RESI5
+                - WVMA5
+                - RSQR5
+                - KLEN
+                - RSQR10
+                - CORR5
+                - CORD5
+                - CORR10
+                - ROC60
+                - RESI10
+                - VSTD5
+                - RSQR60
+                - CORR60
+                - WVMA60
+                - STD5
+                - RSQR20
+                - CORD60
+                - CORD10
+                - CORR20
+                - KLOW
+          - class: RobustZScoreNorm
+            kwargs:
+              fields_group: feature
+              clip_outlier: true
+          - class: Fillna
+            kwargs:
+              fields_group: feature
+        learn_processors:
+          - class: CSRankNorm
+            kwargs:
+              fields_group: label
+
+  # ── HIST ─────────────────────────────────────────
+  hist:
+    name: "HIST"
+    model:
+      class: HIST
+      module_path: qlib.contrib.model.pytorch_hist
+      kwargs:
+        # d_feat 由 apply_factor_lib_overrides 按因子库注入（158 / 240）
+        d_feat: 158
+        hidden_size: 64
+        num_layers: 2
+        dropout: 0.0
+        n_epochs: 200
+        lr: 0.0001
+        early_stop: 20
+        metric: ic
+        loss: mse
+        base_model: GRU
+        model_path: null
+        stock2concept: "todo/cache/hist/stock2concept.npy"
+        stock_index: "todo/cache/hist/stock_index.npy"
+        GPU: 0
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset
+      extra_handler_kwargs:
+        infer_processors:
+          - class: RobustZScoreNorm
+            kwargs:
+              fields_group: feature
+              clip_outlier: true
+          - class: Fillna
+            kwargs:
+              fields_group: feature
+        learn_processors:
+          - class: DropnaLabel
+          - class: CSRankNorm
+            kwargs:
+              fields_group: label
+
+  # ── IGMTF ─────────────────────────────────────────
+  igmtf:
+    name: "IGMTF"
+    model:
+      class: IGMTF
+      module_path: qlib.contrib.model.pytorch_igmtf
+      kwargs:
+        # d_feat 由 apply_factor_lib_overrides 按因子库注入（158 / 240）
+        d_feat: 158
+        hidden_size: 64
+        num_layers: 2
+        dropout: 0.0
+        n_epochs: 200
+        lr: 0.0001
+        early_stop: 20
+        metric: ic
+        loss: mse
+        base_model: GRU
+        model_path: null
+        GPU: 0
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset
+      extra_handler_kwargs:
+        infer_processors:
+          - class: RobustZScoreNorm
+            kwargs:
+              fields_group: feature
+              clip_outlier: true
+          - class: Fillna
+            kwargs:
+              fields_group: feature
+        learn_processors:
+          - class: DropnaLabel
+          - class: CSRankNorm
+            kwargs:
+              fields_group: label
+
+  # ── TCTS ─────────────────────────────────────────
+  tcts:
+    name: "TCTS"
+    model:
+      class: TCTS
+      module_path: qlib.contrib.model.pytorch_tcts
+      kwargs:
+        # d_feat 由 apply_factor_lib_overrides 按因子库注入（158 / 240）
+        d_feat: 158
+        hidden_size: 64
+        num_layers: 2
+        dropout: 0.3
+        n_epochs: 200
+        early_stop: 20
+        batch_size: 800
+        metric: loss
+        loss: mse
+        GPU: 0
+        fore_optimizer: adam
+        weight_optimizer: adam
+        output_dim: 1
+        fore_lr: 0.002
+        weight_lr: 0.002
+        steps: 3
+        target_label: 0
+        lowest_valid_performance: 0.993
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset
+      extra_handler_kwargs:
+        infer_processors:
+          - class: RobustZScoreNorm
+            kwargs:
+              fields_group: feature
+              clip_outlier: true
+          - class: Fillna
+            kwargs:
+              fields_group: feature
+        learn_processors:
+          - class: DropnaLabel
+          - class: CSRankNorm
+            kwargs:
+              fields_group: label
+
+  # ── GATs ─────────────────────────────────────────
+  gats:
+    name: "GATs"
+    model:
+      class: GATs
+      module_path: qlib.contrib.model.pytorch_gats_ts
+      kwargs:
+        d_feat: 20
+        hidden_size: 64
+        num_layers: 2
+        dropout: 0.7
+        n_epochs: 200
+        lr: 0.0001
+        early_stop: 10
+        metric: loss
+        loss: mse
+        base_model: GRU
+        model_path: null
+        GPU: 0
+    dataset:
+      class: TSDatasetH
+      module_path: qlib.data.dataset
+      step_len: 20
+      extra_handler_kwargs:
+        infer_processors:
+          - class: FilterCol
+            kwargs:
+              fields_group: feature
+              col_list:
+                - RESI5
+                - WVMA5
+                - RSQR5
+                - KLEN
+                - RSQR10
+                - CORR5
+                - CORD5
+                - CORR10
+                - ROC60
+                - RESI10
+                - VSTD5
+                - RSQR60
+                - CORR60
+                - WVMA60
+                - STD5
+                - RSQR20
+                - CORD60
+                - CORD10
+                - CORR20
+                - KLOW
+          - class: RobustZScoreNorm
+            kwargs:
+              fields_group: feature
+              clip_outlier: true
+          - class: Fillna
+            kwargs:
+              fields_group: feature
+        learn_processors:
+          - class: DropnaLabel
+          - class: CSRankNorm
+            kwargs:
+              fields_group: label
+
+  # ── AdaRNN（不在本次 15 模型之列，保留配置但禁用）──
+  adarnn:
+    name: "AdaRNN"
+    model:
+      class: ADARNN
+      module_path: qlib.contrib.model.pytorch_adarnn
+      kwargs:
+        d_feat: 158
+        hidden_size: 64
+        num_layers: 2
+        dropout: 0.0
+        n_epochs: 200
+        lr: 0.001
+        early_stop: 20
+        batch_size: 800
+        metric: loss
+        loss: mse
+        len_seq: 1
+        GPU: 0
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset
+      extra_handler_kwargs:
+        infer_processors:
+          - class: RobustZScoreNorm
+            kwargs:
+              fields_group: feature
+              clip_outlier: true
+          - class: Fillna
+            kwargs:
+              fields_group: feature
+        learn_processors:
+          - class: DropnaLabel
+          - class: CSRankNorm
+            kwargs:
+              fields_group: label

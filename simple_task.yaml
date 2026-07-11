@@ -1,0 +1,16 @@
+model:
+  class: LGBModel
+  module_path: qlib.contrib.model.gbdt
+  kwargs:
+    loss: mse
+dataset:
+  class: DatasetH
+  module_path: qlib.data.dataset
+  kwargs:
+    handler:
+      class: Alpha158
+      module_path: qlib.contrib.data.handler
+    segments:
+      train: ["2008-01-01", "2014-12-31"]
+      valid: ["2015-01-01", "2016-12-31"]
+      test: ["2017-01-01", "2020-08-01"]

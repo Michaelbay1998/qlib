@@ -1,0 +1,167 @@
+# ============================================================
+# 基金因子选基 + ML模型交易系统 配置文件 v2
+# 支持: 4模型 × 2因子库 = 最多8组独立运行
+# ============================================================
+
+# ── 全局设置 ───────────────────────────────────────
+global:
+  provider_uri: "qlib/qlib_data/cn_data"
+  db_path: "C:/sqlite/qlib.db"
+  use_gpu: false
+  cache_dir: "cache"
+  output_dir: "output"
+  visualize: true
+
+# ── 数据库表名配置 ─────────────────────────────────
+database:
+  tables:
+    stock_pool: "股票自选已选"                   # 股票池（计算因子的标的）
+    fund_list: "全部自选评分已选"                # 基金列表（买卖标的，含成立日）
+    fund_holdings: "全部自选评分已选持仓股票"     # 基金→持仓股票映射（含模拟占比）
+    fund_nav: "基金分析指标"                     # 基金净值历史（accum_nav, nav_date）
+
+# ── 因子库定义 ─────────────────────────────────────
+factor_libraries:
+  Alpha158:
+    handler_class: MyAlpha158
+    handler_module: todo.my_alpha
+  Alpha158_101:
+    handler_class: MyAlpha158_101
+    handler_module: todo.my_alpha158_101
+
+# ── 模型控制面板 ───────────────────────────────────
+# factors: 使用的因子库列表，每个(模型,因子库)组合独立运行
+model_controls:
+  lightgbm:
+    enabled: true
+    force_retrain: true
+    pred_days: 5
+    # factors: ["Alpha158", "Alpha158_101"]
+    factors: ["Alpha158"]
+  xgboost:
+    enabled: true
+    force_retrain: true
+    pred_days: 5
+    # factors: ["Alpha158", "Alpha158_101"]
+    factors: ["Alpha158"]
+  catboost:
+    enabled: false
+    force_retrain: false
+    pred_days: 5
+    factors: ["Alpha158", "Alpha158_101"]
+  double_ensemble:
+    enabled: false
+    force_retrain: false
+    pred_days: 5
+    factors: ["Alpha158", "Alpha158_101"]
+
+# ── 通用数据配置 ───────────────────────────────────
+common_data:
+  handler:
+    kwargs:
+      start_time: "2017-01-01"
+      end_time: "2026-06-15"
+  segments:
+    train: ["2018-01-01", "2024-06-30"]
+    valid: ["2024-07-01", "2025-06-30"]
+    test:  ["2025-07-01", "2026-06-10"]
+
+# ── 基金回测参数 ───────────────────────────────────
+fund_backtest:
+  start_time: "2025-07-01"
+  end_time: "2026-06-10"
+  account: 1000000
+  topk: 50
+  n_drop: 5
+  commission:
+    open_cost: 0.0
+    close_cost: 0.0015
+  benchmark: "SH000300"
+
+# ── 模型配置 ───────────────────────────────────────
+models:
+  lightgbm:
+    name: "LightGBM"
+    model:
+      class: LGBModel
+      module_path: qlib.contrib.model.gbdt
+      kwargs:
+        loss: mse
+        colsample_bytree: 0.8879
+        learning_rate: 0.0421
+        subsample: 0.8789
+        lambda_l1: 205.6999
+        lambda_l2: 580.9768
+        max_depth: 8
+        num_leaves: 210
+        num_threads: 8
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset
+
+  xgboost:
+    name: "XGBoost"
+    model:
+      class: XGBModel
+      module_path: qlib.contrib.model.xgboost
+      kwargs:
+        eval_metric: rmse
+        colsample_bytree: 0.8879
+        eta: 0.0421
+        max_depth: 8
+        n_estimators: 647
+        subsample: 0.8789
+        nthread: 20
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset
+
+  catboost:
+    name: "CatBoost"
+    model:
+      class: CatBoostModel
+      module_path: qlib.contrib.model.catboost_model
+      kwargs:
+        loss: RMSE
+        learning_rate: 0.0421
+        subsample: 0.8789
+        max_depth: 6
+        num_leaves: 100
+        thread_count: 20
+        grow_policy: Lossguide
+        bootstrap_type: Poisson
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset
+
+  double_ensemble:
+    name: "DoubleEnsemble"
+    model:
+      class: DEnsembleModel
+      module_path: qlib.contrib.model.double_ensemble
+      kwargs:
+        base_model: gbm
+        loss: mse
+        num_models: 3
+        enable_sr: True
+        enable_fs: True
+        alpha1: 1
+        alpha2: 1
+        bins_sr: 10
+        bins_fs: 5
+        decay: 0.5
+        sample_ratios: [0.8, 0.7, 0.6, 0.5, 0.4]
+        sub_weights: [1, 1, 1]
+        epochs: 28
+        colsample_bytree: 0.8879
+        learning_rate: 0.2
+        subsample: 0.8789
+        lambda_l1: 205.6999
+        lambda_l2: 580.9768
+        max_depth: 8
+        num_leaves: 210
+        num_threads: 20
+        verbosity: -1
+    dataset:
+      class: DatasetH
+      module_path: qlib.data.dataset

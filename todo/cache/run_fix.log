@@ -1,0 +1,967 @@
+[39048:MainThread](2026-07-08 08:06:46,302) INFO - qlib.Initialization - [config.py:462] - default_conf: client.
+[39048:MainThread](2026-07-08 08:06:47,197) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.
+[39048:MainThread](2026-07-08 08:06:47,198) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': WindowsPath('D:/pythonsrc/qlib/qlib/qlib_data/cn_data')}
+============================================================
+  多模型量化基准测试（矩阵流水线）
+  启用模型: ['lightgbm', 'xgboost', 'catboost', 'linear', 'lstm', 'alstm', 'mlp', 'double_ensemble']
+  因子库: ['Alpha158', 'Alpha158_101']
+  启动时间: 2026-07-08 08:06:46
+============================================================
+
+[1/4] 初始化 Qlib...
+  Qlib 已初始化: D:\pythonsrc\qlib\qlib\qlib_data\cn_data
+
+[2/4] 读取股票池...
+  股票池: 355 只
+
+[3/4] HIST 预处理...
+  [HIST预处理] 文件已存在且股票数匹配（355），跳过
+
+[4/4] 环境检查...
+  GPU: 可用 (use_gpu=True)
+
+============================================================
+  [LightGBM] 因子库=Alpha158  pred_days=5
+============================================================
+  [d_feat] LGBModel on Alpha158: 无需维度切换
+  初始化数据集...
+[39048:MainThread](2026-07-08 08:09:44,959) INFO - qlib.timer - [log.py:127] - Time cost: 173.104s | Loading data Done
+[39048:MainThread](2026-07-08 08:09:45,802) INFO - qlib.timer - [log.py:127] - Time cost: 0.252s | DropnaLabel Done
+[39048:MainThread](2026-07-08 08:09:48,348) INFO - qlib.timer - [log.py:127] - Time cost: 2.545s | CSZScoreNorm Done
+[39048:MainThread](2026-07-08 08:09:48,374) INFO - qlib.timer - [log.py:127] - Time cost: 3.412s | fit & process data Done
+[39048:MainThread](2026-07-08 08:09:48,374) INFO - qlib.timer - [log.py:127] - Time cost: 176.518s | Init data Done
+  [缓存] 训练已完成，跳过
+  [缓存] 模型已加载: D:\pythonsrc\qlib\todo\cache\lightgbm_Alpha158_pred5d\model.pkl
+  [缓存] 加载预测结果: D:\pythonsrc\qlib\todo\cache\lightgbm_Alpha158_pred5d\pred_label.csv
+  [缓存] 加载回测报告
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\lightgbm_Alpha158_pred5d\cumulative_return.png
+  [缓存] 加载IC分析: D:\pythonsrc\qlib\todo\cache\lightgbm_Alpha158_pred5d\ic_analysis.json
+  [缓存] 加载IC衰减分析: D:\pythonsrc\qlib\todo\cache\lightgbm_Alpha158_pred5d\ic_decay.json
+  [缓存] 加载准确率分析
+  [缓存] 加载因子重要性: D:\pythonsrc\qlib\todo\cache\lightgbm_Alpha158_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\lightgbm_Alpha158_pred5d\factor_importance.png
+  [LightGBM(Alpha158)] 完成!
+  ── LightGBM(Alpha158) 关键指标 (pred_days=5) ──
+  IC均值: 0.0157  ICIR: 0.15  Rank_IC均值: 0.0346
+  年化收益: 225.02%  夏普: 4.54  最大回撤: -13.52%
+  Top10%准确率: 57.7%  Top30%准确率: 54.8%  全量准确率: 47.8%
+  IC衰减: 峰值在10日(IC=0.0190)  20日IC=0.0136
+
+============================================================
+  [LightGBM] 因子库=Alpha158_101  pred_days=5
+============================================================
+  [d_feat] LGBModel on Alpha158_101: 无需维度切换
+  初始化数据集...
+[39048:MainThread](2026-07-08 08:12:55,663) INFO - qlib.timer - [log.py:127] - Time cost: 185.498s | Loading data Done
+[39048:MainThread](2026-07-08 08:18:26,179) INFO - qlib.timer - [log.py:127] - Time cost: 329.715s | ProcessInf Done
+[39048:MainThread](2026-07-08 08:18:27,793) INFO - qlib.timer - [log.py:127] - Time cost: 1.612s | Fillna Done
+[39048:MainThread](2026-07-08 08:18:28,215) INFO - qlib.timer - [log.py:127] - Time cost: 0.189s | DropnaLabel Done
+[39048:MainThread](2026-07-08 08:18:30,782) INFO - qlib.timer - [log.py:127] - Time cost: 2.567s | CSZScoreNorm Done
+[39048:MainThread](2026-07-08 08:18:30,822) INFO - qlib.timer - [log.py:127] - Time cost: 335.158s | fit & process data Done
+[39048:MainThread](2026-07-08 08:18:30,822) INFO - qlib.timer - [log.py:127] - Time cost: 520.658s | Init data Done
+  [缓存] 训练已完成，跳过
+  [缓存] 模型已加载: D:\pythonsrc\qlib\todo\cache\lightgbm_Alpha158_101_pred5d\model.pkl
+  [缓存] 加载预测结果: D:\pythonsrc\qlib\todo\cache\lightgbm_Alpha158_101_pred5d\pred_label.csv
+  [缓存] 加载回测报告
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\lightgbm_Alpha158_101_pred5d\cumulative_return.png
+  [缓存] 加载IC分析: D:\pythonsrc\qlib\todo\cache\lightgbm_Alpha158_101_pred5d\ic_analysis.json
+  [缓存] 加载IC衰减分析: D:\pythonsrc\qlib\todo\cache\lightgbm_Alpha158_101_pred5d\ic_decay.json
+  [缓存] 加载准确率分析
+  [缓存] 加载因子重要性: D:\pythonsrc\qlib\todo\cache\lightgbm_Alpha158_101_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\lightgbm_Alpha158_101_pred5d\factor_importance.png
+  [LightGBM(Alpha158_101)] 完成!
+  ── LightGBM(Alpha158_101) 关键指标 (pred_days=5) ──
+  IC均值: 0.0228  ICIR: 0.23  Rank_IC均值: 0.0451
+  年化收益: 220.91%  夏普: 4.48  最大回撤: -16.06%
+  Top10%准确率: 56.8%  Top30%准确率: 55.4%  全量准确率: 48.1%
+  IC衰减: 峰值在15日(IC=0.0242)  20日IC=0.0190
+
+============================================================
+  [XGBoost] 因子库=Alpha158  pred_days=5
+============================================================
+  [d_feat] XGBModel on Alpha158: 无需维度切换
+  初始化数据集...
+[39048:MainThread](2026-07-08 08:21:25,004) INFO - qlib.timer - [log.py:127] - Time cost: 173.262s | Loading data Done
+[39048:MainThread](2026-07-08 08:21:25,749) INFO - qlib.timer - [log.py:127] - Time cost: 0.231s | DropnaLabel Done
+[39048:MainThread](2026-07-08 08:21:28,162) INFO - qlib.timer - [log.py:127] - Time cost: 2.413s | CSZScoreNorm Done
+[39048:MainThread](2026-07-08 08:21:28,188) INFO - qlib.timer - [log.py:127] - Time cost: 3.184s | fit & process data Done
+[39048:MainThread](2026-07-08 08:21:28,189) INFO - qlib.timer - [log.py:127] - Time cost: 176.447s | Init data Done
+  [缓存] 训练已完成，跳过
+  [缓存] 模型已加载: D:\pythonsrc\qlib\todo\cache\xgboost_Alpha158_pred5d\model.pkl
+  [缓存] 加载预测结果: D:\pythonsrc\qlib\todo\cache\xgboost_Alpha158_pred5d\pred_label.csv
+  [缓存] 加载回测报告
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\xgboost_Alpha158_pred5d\cumulative_return.png
+  [缓存] 加载IC分析: D:\pythonsrc\qlib\todo\cache\xgboost_Alpha158_pred5d\ic_analysis.json
+  [缓存] 加载IC衰减分析: D:\pythonsrc\qlib\todo\cache\xgboost_Alpha158_pred5d\ic_decay.json
+  [缓存] 加载准确率分析
+  [缓存] 加载因子重要性: D:\pythonsrc\qlib\todo\cache\xgboost_Alpha158_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\xgboost_Alpha158_pred5d\factor_importance.png
+  [XGBoost(Alpha158)] 完成!
+  ── XGBoost(Alpha158) 关键指标 (pred_days=5) ──
+  IC均值: 0.0237  ICIR: 0.24  Rank_IC均值: 0.0355
+  年化收益: 206.18%  夏普: 4.09  最大回撤: -14.69%
+  Top10%准确率: 56.4%  Top30%准确率: 54.5%  全量准确率: 47.5%
+  IC衰减: 峰值在5日(IC=0.0232)  20日IC=0.0111
+
+============================================================
+  [XGBoost] 因子库=Alpha158_101  pred_days=5
+============================================================
+  [d_feat] XGBModel on Alpha158_101: 无需维度切换
+  初始化数据集...
+[39048:MainThread](2026-07-08 08:24:46,595) INFO - qlib.timer - [log.py:127] - Time cost: 197.351s | Loading data Done
+[39048:MainThread](2026-07-08 09:06:29,428) INFO - qlib.timer - [log.py:127] - Time cost: 2502.026s | ProcessInf Done
+[39048:MainThread](2026-07-08 09:06:32,373) INFO - qlib.timer - [log.py:127] - Time cost: 2.942s | Fillna Done
+[39048:MainThread](2026-07-08 09:06:32,906) INFO - qlib.timer - [log.py:127] - Time cost: 0.247s | DropnaLabel Done
+[39048:MainThread](2026-07-08 09:06:37,573) INFO - qlib.timer - [log.py:127] - Time cost: 4.667s | CSZScoreNorm Done
+[39048:MainThread](2026-07-08 09:06:37,640) INFO - qlib.timer - [log.py:127] - Time cost: 2511.042s | fit & process data Done
+[39048:MainThread](2026-07-08 09:06:37,641) INFO - qlib.timer - [log.py:127] - Time cost: 2708.395s | Init data Done
+  [缓存] 训练已完成，跳过
+  [缓存] 模型已加载: D:\pythonsrc\qlib\todo\cache\xgboost_Alpha158_101_pred5d\model.pkl
+  [缓存] 加载预测结果: D:\pythonsrc\qlib\todo\cache\xgboost_Alpha158_101_pred5d\pred_label.csv
+  [缓存] 加载回测报告
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\xgboost_Alpha158_101_pred5d\cumulative_return.png
+  [缓存] 加载IC分析: D:\pythonsrc\qlib\todo\cache\xgboost_Alpha158_101_pred5d\ic_analysis.json
+  [缓存] 加载IC衰减分析: D:\pythonsrc\qlib\todo\cache\xgboost_Alpha158_101_pred5d\ic_decay.json
+  [缓存] 加载准确率分析
+  [缓存] 加载因子重要性: D:\pythonsrc\qlib\todo\cache\xgboost_Alpha158_101_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\xgboost_Alpha158_101_pred5d\factor_importance.png
+  [XGBoost(Alpha158_101)] 完成!
+  ── XGBoost(Alpha158_101) 关键指标 (pred_days=5) ──
+  IC均值: 0.0286  ICIR: 0.29  Rank_IC均值: 0.0427
+  年化收益: 275.28%  夏普: 4.69  最大回撤: -14.42%
+  Top10%准确率: 56.8%  Top30%准确率: 55.8%  全量准确率: 48.3%
+  IC衰减: 峰值在5日(IC=0.0270)  20日IC=0.0198
+
+============================================================
+  [CatBoost] 因子库=Alpha158  pred_days=5
+============================================================
+  [d_feat] CatBoostModel on Alpha158: 无需维度切换
+  初始化数据集...
+[39048:MainThread](2026-07-08 09:10:08,721) INFO - qlib.timer - [log.py:127] - Time cost: 209.431s | Loading data Done
+[39048:MainThread](2026-07-08 09:10:09,513) INFO - qlib.timer - [log.py:127] - Time cost: 0.266s | DropnaLabel Done
+[39048:MainThread](2026-07-08 09:10:11,975) INFO - qlib.timer - [log.py:127] - Time cost: 2.460s | CSZScoreNorm Done
+[39048:MainThread](2026-07-08 09:10:12,001) INFO - qlib.timer - [log.py:127] - Time cost: 3.279s | fit & process data Done
+[39048:MainThread](2026-07-08 09:10:12,002) INFO - qlib.timer - [log.py:127] - Time cost: 212.712s | Init data Done
+  [缓存] 训练已完成，跳过
+  [缓存] 模型已加载: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_pred5d\model.pkl
+  [缓存] 加载预测结果: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_pred5d\pred_label.csv
+  [缓存] 加载回测报告
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_pred5d\cumulative_return.png
+  [缓存] 加载IC分析: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_pred5d\ic_analysis.json
+  [缓存] 加载IC衰减分析: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_pred5d\ic_decay.json
+  [缓存] 加载准确率分析
+  [缓存] 加载因子重要性: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_pred5d\factor_importance.png
+  [CatBoost(Alpha158)] 完成!
+  ── CatBoost(Alpha158) 关键指标 (pred_days=5) ──
+  IC均值: 0.0252  ICIR: 0.24  Rank_IC均值: 0.0370
+  年化收益: 226.36%  夏普: 4.62  最大回撤: -14.04%
+  Top10%准确率: 56.7%  Top30%准确率: 53.8%  全量准确率: 46.9%
+  IC衰减: 峰值在5日(IC=0.0266)  20日IC=0.0137
+
+============================================================
+  [CatBoost] 因子库=Alpha158_101  pred_days=5
+============================================================
+  [d_feat] CatBoostModel on Alpha158_101: 无需维度切换
+  初始化数据集...
+[39048:MainThread](2026-07-08 09:13:52,270) INFO - qlib.timer - [log.py:127] - Time cost: 219.394s | Loading data Done
+[39048:MainThread](2026-07-08 09:24:08,060) INFO - qlib.timer - [log.py:127] - Time cost: 614.930s | ProcessInf Done
+[39048:MainThread](2026-07-08 09:24:11,248) INFO - qlib.timer - [log.py:127] - Time cost: 3.186s | Fillna Done
+[39048:MainThread](2026-07-08 09:24:11,784) INFO - qlib.timer - [log.py:127] - Time cost: 0.239s | DropnaLabel Done
+[39048:MainThread](2026-07-08 09:24:16,813) INFO - qlib.timer - [log.py:127] - Time cost: 5.029s | CSZScoreNorm Done
+[39048:MainThread](2026-07-08 09:24:16,875) INFO - qlib.timer - [log.py:127] - Time cost: 624.604s | fit & process data Done
+[39048:MainThread](2026-07-08 09:24:16,876) INFO - qlib.timer - [log.py:127] - Time cost: 844.001s | Init data Done
+  训练模型...
+  [catboost] 验证集丢弃 684 个 NaN/inf 标签样本
+0:	learn: 0.9956367	test: 0.9984561	best: 0.9984561 (0)	total: 210ms	remaining: 3m 30s
+20:	learn: 0.9742009	test: 0.9977134	best: 0.9977134 (20)	total: 1.21s	remaining: 56.3s
+40:	learn: 0.9679651	test: 0.9974417	best: 0.9974207 (39)	total: 2.07s	remaining: 48.5s
+60:	learn: 0.9650108	test: 0.9974440	best: 0.9973125 (53)	total: 3s	remaining: 46.2s
+80:	learn: 0.9627805	test: 0.9974427	best: 0.9973125 (53)	total: 4.03s	remaining: 45.7s
+100:	learn: 0.9607735	test: 0.9975280	best: 0.9973125 (53)	total: 4.97s	remaining: 44.2s
+bestTest = 0.9973125084
+bestIteration = 53
+Shrink model to first 54 iterations.
+  模型已保存: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_101_pred5d\model.pkl
+  预测中...
+  已保存: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_101_pred5d\pred_label.csv
+  回测中...
+[39048:MainThread](2026-07-08 09:24:31,701) WARNING - qlib.BaseExecutor - [executor.py:121] - `common_infra` is not set for <qlib.backtest.executor.SimulatorExecutor object at 0x000001A400181850>
+[39048:MainThread](2026-07-08 09:24:31,717) INFO - qlib.backtest caller - [__init__.py:93] - Create new exchange
+[39048:MainThread](2026-07-08 09:26:21,969) WARNING - qlib.online operator - [exchange.py:219] - $close field data contains nan.
+[39048:MainThread](2026-07-08 09:26:21,972) WARNING - qlib.online operator - [exchange.py:219] - $close field data contains nan.
+backtest loop:   0%|          | 0/235 [00:00<?, ?it/s]backtest loop:   2%|▏         | 4/235 [00:00<00:08, 25.85it/s]backtest loop:   4%|▍         | 9/235 [00:00<00:07, 28.69it/s]backtest loop:   6%|▌         | 14/235 [00:00<00:06, 31.58it/s]backtest loop:   8%|▊         | 19/235 [00:00<00:07, 30.60it/s]backtest loop:  10%|█         | 24/235 [00:00<00:06, 31.23it/s]backtest loop:  12%|█▏        | 29/235 [00:00<00:06, 31.20it/s]backtest loop:  14%|█▍        | 33/235 [00:01<00:06, 33.06it/s]backtest loop:  16%|█▌        | 37/235 [00:01<00:06, 31.85it/s]backtest loop:  17%|█▋        | 41/235 [00:01<00:06, 30.26it/s]backtest loop:  19%|█▉        | 45/235 [00:01<00:06, 28.59it/s]backtest loop:  21%|██        | 49/235 [00:01<00:06, 28.95it/s]backtest loop:  23%|██▎       | 54/235 [00:01<00:06, 28.46it/s]backtest loop:  25%|██▍       | 58/235 [00:01<00:05, 30.93it/s]backtest loop:  26%|██▋       | 62/235 [00:02<00:05, 29.44it/s]backtest loop:  28%|██▊       | 66/235 [00:02<00:06, 25.67it/s]backtest loop:  29%|██▉       | 69/235 [00:02<00:06, 24.97it/s]backtest loop:  31%|███       | 73/235 [00:02<00:06, 25.42it/s]backtest loop:  33%|███▎      | 77/235 [00:02<00:05, 28.60it/s]backtest loop:  34%|███▍      | 81/235 [00:02<00:05, 28.17it/s]backtest loop:  36%|███▌      | 84/235 [00:02<00:05, 27.04it/s]backtest loop:  37%|███▋      | 88/235 [00:03<00:05, 27.23it/s]backtest loop:  40%|███▉      | 93/235 [00:03<00:04, 31.31it/s]backtest loop:  42%|████▏     | 98/235 [00:03<00:04, 30.61it/s]backtest loop:  44%|████▍     | 103/235 [00:03<00:04, 30.48it/s]backtest loop:  46%|████▌     | 107/235 [00:03<00:03, 32.03it/s]backtest loop:  47%|████▋     | 111/235 [00:03<00:04, 30.21it/s]backtest loop:  49%|████▉     | 115/235 [00:03<00:04, 29.32it/s]backtest loop:  50%|█████     | 118/235 [00:04<00:04, 27.37it/s]backtest loop:  52%|█████▏    | 123/235 [00:04<00:03, 29.69it/s]backtest loop:  54%|█████▎    | 126/235 [00:04<00:03, 27.50it/s]backtest loop:  56%|█████▌    | 131/235 [00:04<00:03, 28.81it/s]backtest loop:  58%|█████▊    | 136/235 [00:04<00:03, 29.62it/s]backtest loop:  60%|█████▉    | 140/235 [00:04<00:03, 31.56it/s]backtest loop:  61%|██████▏   | 144/235 [00:04<00:02, 31.83it/s]backtest loop:  63%|██████▎   | 148/235 [00:05<00:02, 29.89it/s]backtest loop:  65%|██████▍   | 152/235 [00:05<00:02, 31.44it/s]backtest loop:  66%|██████▋   | 156/235 [00:05<00:02, 30.62it/s]backtest loop:  68%|██████▊   | 160/235 [00:05<00:02, 31.67it/s]backtest loop:  70%|███████   | 165/235 [00:05<00:02, 31.70it/s]backtest loop:  72%|███████▏  | 170/235 [00:05<00:02, 31.00it/s]backtest loop:  74%|███████▍  | 175/235 [00:05<00:01, 32.51it/s]backtest loop:  77%|███████▋  | 180/235 [00:06<00:01, 31.64it/s]backtest loop:  78%|███████▊  | 184/235 [00:06<00:01, 33.27it/s]backtest loop:  80%|████████  | 188/235 [00:06<00:01, 31.90it/s]backtest loop:  82%|████████▏ | 192/235 [00:06<00:01, 31.07it/s]backtest loop:  83%|████████▎ | 196/235 [00:06<00:01, 29.86it/s]backtest loop:  85%|████████▌ | 200/235 [00:06<00:01, 28.67it/s]backtest loop:  87%|████████▋ | 204/235 [00:06<00:01, 29.81it/s]backtest loop:  89%|████████▊ | 208/235 [00:06<00:00, 32.08it/s]backtest loop:  90%|█████████ | 212/235 [00:07<00:00, 31.80it/s]backtest loop:  92%|█████████▏| 216/235 [00:07<00:00, 30.01it/s]backtest loop:  94%|█████████▍| 221/235 [00:07<00:00, 29.72it/s]backtest loop:  96%|█████████▌| 226/235 [00:07<00:00, 30.40it/s]backtest loop:  98%|█████████▊| 231/235 [00:07<00:00, 33.59it/s]backtest loop: 100%|██████████| 235/235 [00:07<00:00, 33.22it/s]backtest loop: 100%|██████████| 235/235 [00:07<00:00, 30.20it/s]
+  回测报告已保存: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_101_pred5d\report_normal_df.csv
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_101_pred5d\cumulative_return.png
+  计算IC/ICIR...
+  已保存: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_101_pred5d\ic_analysis.json
+  计算IC衰减曲线...
+  已保存: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_101_pred5d\ic_decay.json
+  IC衰减图已保存: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_101_pred5d\ic_decay.png
+  已保存: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_101_pred5d\accuracy_analysis.json
+  计算因子重要性...
+  特征数: 158
+  已保存: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_101_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\catboost_Alpha158_101_pred5d\factor_importance.png
+  [CatBoost(Alpha158_101)] 完成!
+  ── CatBoost(Alpha158_101) 关键指标 (pred_days=5) ──
+  IC均值: 0.0226  ICIR: 0.22  Rank_IC均值: 0.0417
+  年化收益: 221.48%  夏普: 4.50  最大回撤: -13.80%
+  Top10%准确率: 57.0%  Top30%准确率: 54.1%  全量准确率: 47.1%
+  IC衰减: 峰值在15日(IC=0.0235)  20日IC=0.0232
+
+============================================================
+  [Linear] 因子库=Alpha158  pred_days=5
+============================================================
+  [d_feat] LinearModel on Alpha158: 无需维度切换
+  初始化数据集...
+[39048:MainThread](2026-07-08 09:32:16,142) INFO - qlib.timer - [log.py:127] - Time cost: 202.180s | Loading data Done
+[39048:MainThread](2026-07-08 09:32:24,502) INFO - qlib.timer - [log.py:127] - Time cost: 7.690s | RobustZScoreNorm Done
+[39048:MainThread](2026-07-08 09:32:26,229) INFO - qlib.timer - [log.py:127] - Time cost: 1.727s | Fillna Done
+[39048:MainThread](2026-07-08 09:32:27,159) INFO - qlib.timer - [log.py:127] - Time cost: 0.336s | DropnaLabel Done
+[39048:MainThread](2026-07-08 09:32:27,667) INFO - qlib.timer - [log.py:127] - Time cost: 0.506s | CSRankNorm Done
+[39048:MainThread](2026-07-08 09:32:27,712) INFO - qlib.timer - [log.py:127] - Time cost: 11.569s | fit & process data Done
+[39048:MainThread](2026-07-08 09:32:27,713) INFO - qlib.timer - [log.py:127] - Time cost: 213.751s | Init data Done
+  [缓存] 训练已完成，跳过
+  [缓存] 模型已加载: D:\pythonsrc\qlib\todo\cache\linear_Alpha158_pred5d\model.pkl
+  [缓存] 加载预测结果: D:\pythonsrc\qlib\todo\cache\linear_Alpha158_pred5d\pred_label.csv
+  [缓存] 加载回测报告
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\linear_Alpha158_pred5d\cumulative_return.png
+  [缓存] 加载IC分析: D:\pythonsrc\qlib\todo\cache\linear_Alpha158_pred5d\ic_analysis.json
+  [缓存] 加载IC衰减分析: D:\pythonsrc\qlib\todo\cache\linear_Alpha158_pred5d\ic_decay.json
+  [缓存] 加载准确率分析
+  [缓存] 加载因子重要性: D:\pythonsrc\qlib\todo\cache\linear_Alpha158_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\linear_Alpha158_pred5d\factor_importance.png
+  [Linear(Alpha158)] 完成!
+  ── Linear(Alpha158) 关键指标 (pred_days=5) ──
+  IC均值: -0.0125  ICIR: -0.09  Rank_IC均值: 0.0213
+  年化收益: 150.95%  夏普: 4.51  最大回撤: -11.73%
+  Top10%准确率: 54.8%  Top30%准确率: 55.2%  全量准确率: 48.0%
+  IC衰减: 峰值在1日(IC=-0.0034)  20日IC=-0.0335
+
+============================================================
+  [Linear] 因子库=Alpha158_101  pred_days=5
+============================================================
+  [d_feat] LinearModel on Alpha158_101: 无需维度切换
+  [processors] LinearModel on Alpha158_101: 合并 extra_infer_processors ['RobustZScoreNorm']
+  初始化数据集...
+[39048:MainThread](2026-07-08 09:36:33,344) INFO - qlib.timer - [log.py:127] - Time cost: 243.849s | Loading data Done
+[39048:MainThread](2026-07-08 09:36:46,298) INFO - qlib.timer - [log.py:127] - Time cost: 11.745s | RobustZScoreNorm Done
+[39048:MainThread](2026-07-08 09:36:48,882) INFO - qlib.timer - [log.py:127] - Time cost: 2.584s | Fillna Done
+[39048:MainThread](2026-07-08 09:36:50,272) INFO - qlib.timer - [log.py:127] - Time cost: 0.488s | DropnaLabel Done
+[39048:MainThread](2026-07-08 09:36:50,771) INFO - qlib.timer - [log.py:127] - Time cost: 0.497s | CSRankNorm Done
+[39048:MainThread](2026-07-08 09:36:50,831) INFO - qlib.timer - [log.py:127] - Time cost: 17.486s | fit & process data Done
+[39048:MainThread](2026-07-08 09:36:50,833) INFO - qlib.timer - [log.py:127] - Time cost: 261.338s | Init data Done
+  [缓存] 训练已完成，跳过
+  [缓存] 模型已加载: D:\pythonsrc\qlib\todo\cache\linear_Alpha158_101_pred5d\model.pkl
+  [缓存] 加载预测结果: D:\pythonsrc\qlib\todo\cache\linear_Alpha158_101_pred5d\pred_label.csv
+  [缓存] 加载回测报告
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\linear_Alpha158_101_pred5d\cumulative_return.png
+  [缓存] 加载IC分析: D:\pythonsrc\qlib\todo\cache\linear_Alpha158_101_pred5d\ic_analysis.json
+  [缓存] 加载IC衰减分析: D:\pythonsrc\qlib\todo\cache\linear_Alpha158_101_pred5d\ic_decay.json
+  [缓存] 加载准确率分析
+  [缓存] 加载因子重要性: D:\pythonsrc\qlib\todo\cache\linear_Alpha158_101_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\linear_Alpha158_101_pred5d\factor_importance.png
+  [Linear(Alpha158_101)] 完成!
+  ── Linear(Alpha158_101) 关键指标 (pred_days=5) ──
+  IC均值: -0.0149  ICIR: -0.11  Rank_IC均值: 0.0201
+  年化收益: 143.85%  夏普: 4.28  最大回撤: -11.01%
+  Top10%准确率: 54.8%  Top30%准确率: 55.4%  全量准确率: 48.5%
+  IC衰减: 峰值在1日(IC=-0.0031)  20日IC=-0.0326
+
+============================================================
+  [DoubleEnsemble] 因子库=Alpha158  pred_days=5
+============================================================
+  [d_feat] DEnsembleModel on Alpha158: 无需维度切换
+  初始化数据集...
+[39048:MainThread](2026-07-08 09:40:33,700) INFO - qlib.timer - [log.py:127] - Time cost: 221.082s | Loading data Done
+[39048:MainThread](2026-07-08 09:40:34,882) INFO - qlib.timer - [log.py:127] - Time cost: 0.344s | DropnaLabel Done
+[39048:MainThread](2026-07-08 09:40:39,739) INFO - qlib.timer - [log.py:127] - Time cost: 4.855s | CSZScoreNorm Done
+[39048:MainThread](2026-07-08 09:40:39,781) INFO - qlib.timer - [log.py:127] - Time cost: 6.079s | fit & process data Done
+[39048:MainThread](2026-07-08 09:40:39,782) INFO - qlib.timer - [log.py:127] - Time cost: 227.164s | Init data Done
+  [缓存] 训练已完成，跳过
+[39048:MainThread](2026-07-08 09:40:39,784) INFO - qlib.DEnsembleModel - [double_ensemble.py:57] - Double Ensemble Model...
+  [缓存] 模型已加载: D:\pythonsrc\qlib\todo\cache\double_ensemble_Alpha158_pred5d\model.pkl
+  [缓存] 加载预测结果: D:\pythonsrc\qlib\todo\cache\double_ensemble_Alpha158_pred5d\pred_label.csv
+  [缓存] 加载回测报告
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\double_ensemble_Alpha158_pred5d\cumulative_return.png
+  [缓存] 加载IC分析: D:\pythonsrc\qlib\todo\cache\double_ensemble_Alpha158_pred5d\ic_analysis.json
+  [缓存] 加载IC衰减分析: D:\pythonsrc\qlib\todo\cache\double_ensemble_Alpha158_pred5d\ic_decay.json
+  [缓存] 加载准确率分析
+  [缓存] 加载因子重要性: D:\pythonsrc\qlib\todo\cache\double_ensemble_Alpha158_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\double_ensemble_Alpha158_pred5d\factor_importance.png
+  [DoubleEnsemble(Alpha158)] 完成!
+  ── DoubleEnsemble(Alpha158) 关键指标 (pred_days=5) ──
+  IC均值: 0.0283  ICIR: 0.30  Rank_IC均值: 0.0390
+  年化收益: 271.51%  夏普: 4.94  最大回撤: -14.12%
+  Top10%准确率: 57.3%  Top30%准确率: 55.8%  全量准确率: 49.6%
+  IC衰减: 峰值在10日(IC=0.0302)  20日IC=0.0244
+
+============================================================
+  [DoubleEnsemble] 因子库=Alpha158_101  pred_days=5
+============================================================
+  [d_feat] DEnsembleModel on Alpha158_101: 无需维度切换
+  初始化数据集...
+[39048:MainThread](2026-07-08 09:45:05,756) INFO - qlib.timer - [log.py:127] - Time cost: 264.334s | Loading data Done
+[39048:MainThread](2026-07-08 09:54:34,229) INFO - qlib.timer - [log.py:127] - Time cost: 567.358s | ProcessInf Done
+[39048:MainThread](2026-07-08 09:54:37,411) INFO - qlib.timer - [log.py:127] - Time cost: 3.180s | Fillna Done
+[39048:MainThread](2026-07-08 09:54:37,967) INFO - qlib.timer - [log.py:127] - Time cost: 0.258s | DropnaLabel Done
+[39048:MainThread](2026-07-08 09:54:42,668) INFO - qlib.timer - [log.py:127] - Time cost: 4.701s | CSZScoreNorm Done
+[39048:MainThread](2026-07-08 09:54:42,730) INFO - qlib.timer - [log.py:127] - Time cost: 576.972s | fit & process data Done
+[39048:MainThread](2026-07-08 09:54:42,731) INFO - qlib.timer - [log.py:127] - Time cost: 841.310s | Init data Done
+  [缓存] 训练已完成，跳过
+[39048:MainThread](2026-07-08 09:54:42,732) INFO - qlib.DEnsembleModel - [double_ensemble.py:57] - Double Ensemble Model...
+  [缓存] 模型已加载: D:\pythonsrc\qlib\todo\cache\double_ensemble_Alpha158_101_pred5d\model.pkl
+  [缓存] 加载预测结果: D:\pythonsrc\qlib\todo\cache\double_ensemble_Alpha158_101_pred5d\pred_label.csv
+  [缓存] 加载回测报告
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\double_ensemble_Alpha158_101_pred5d\cumulative_return.png
+  [缓存] 加载IC分析: D:\pythonsrc\qlib\todo\cache\double_ensemble_Alpha158_101_pred5d\ic_analysis.json
+  [缓存] 加载IC衰减分析: D:\pythonsrc\qlib\todo\cache\double_ensemble_Alpha158_101_pred5d\ic_decay.json
+  [缓存] 加载准确率分析
+  [缓存] 加载因子重要性: D:\pythonsrc\qlib\todo\cache\double_ensemble_Alpha158_101_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\double_ensemble_Alpha158_101_pred5d\factor_importance.png
+  [DoubleEnsemble(Alpha158_101)] 完成!
+  ── DoubleEnsemble(Alpha158_101) 关键指标 (pred_days=5) ──
+  IC均值: 0.0244  ICIR: 0.26  Rank_IC均值: 0.0418
+  年化收益: 241.44%  夏普: 4.72  最大回撤: -13.11%
+  Top10%准确率: 57.1%  Top30%准确率: 56.3%  全量准确率: 49.8%
+  IC衰减: 峰值在15日(IC=0.0273)  20日IC=0.0240
+  [强制重新训练] 清除 MLP(Alpha158) 缓存...
+
+============================================================
+  [MLP] 因子库=Alpha158  pred_days=5
+============================================================
+  [d_feat] DNNModelPytorch on Alpha158: input_dim=157
+  初始化数据集...
+[39048:MainThread](2026-07-08 09:58:16,637) INFO - qlib.timer - [log.py:127] - Time cost: 212.188s | Loading data Done
+[39048:MainThread](2026-07-08 09:58:17,559) INFO - qlib.timer - [log.py:127] - Time cost: 0.175s | DropCol Done
+[39048:MainThread](2026-07-08 10:03:04,520) INFO - qlib.timer - [log.py:127] - Time cost: 286.960s | CSZFillna Done
+[39048:MainThread](2026-07-08 10:03:05,379) INFO - qlib.timer - [log.py:127] - Time cost: 0.187s | DropCol Done
+[39048:MainThread](2026-07-08 10:03:12,878) INFO - qlib.timer - [log.py:127] - Time cost: 7.499s | RobustZScoreNorm Done
+[39048:MainThread](2026-07-08 10:03:14,791) INFO - qlib.timer - [log.py:127] - Time cost: 1.911s | DropnaProcessor Done
+[39048:MainThread](2026-07-08 10:03:15,928) INFO - qlib.timer - [log.py:127] - Time cost: 1.135s | DropnaLabel Done
+[39048:MainThread](2026-07-08 10:03:20,374) INFO - qlib.timer - [log.py:127] - Time cost: 4.443s | CSZScoreNorm Done
+[39048:MainThread](2026-07-08 10:03:20,416) INFO - qlib.timer - [log.py:127] - Time cost: 303.777s | fit & process data Done
+[39048:MainThread](2026-07-08 10:03:20,417) INFO - qlib.timer - [log.py:127] - Time cost: 515.969s | Init data Done
+  训练模型...
+[39048:MainThread](2026-07-08 10:03:20,419) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:82] - DNN pytorch version...
+[39048:MainThread](2026-07-08 10:03:20,421) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:104] - DNN parameters setting:
+lr : 0.002
+max_steps : 8000
+batch_size : 8192
+early_stop_rounds : 50
+eval_steps : 20
+optimizer : adam
+loss_type : mse
+seed : None
+device : cuda:0
+use_GPU : True
+weight_decay : 0.0002
+enable data parall : False
+pt_model_uri: qlib.contrib.model.pytorch_nn.Net
+pt_model_kwargs: {'input_dim': 157}
+[39048:MainThread](2026-07-08 10:03:20,462) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:138] - model:
+Net(
+  (dnn_layers): ModuleList(
+    (0): Dropout(p=0.05, inplace=False)
+    (1): Sequential(
+      (0): Linear(in_features=157, out_features=256, bias=True)
+      (1): BatchNorm1d(256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (2): LeakyReLU(negative_slope=0.1)
+    )
+    (2): Dropout(p=0.05, inplace=False)
+    (3): Linear(in_features=256, out_features=1, bias=True)
+  )
+)
+[39048:MainThread](2026-07-08 10:03:20,463) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:139] - model size: 0.0393 MB
+[39048:MainThread](2026-07-08 10:03:30,025) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:234] - training...
+[39048:MainThread](2026-07-08 10:03:31,170) INFO - qlib.workflow - [exp.py:258] - Experiment 761624715951314184 starts running ...
+[39048:MainThread](2026-07-08 10:03:31,896) INFO - qlib.workflow - [recorder.py:345] - Recorder 02000882a678492eb8b2cbf3168635aa starts running under Experiment 761624715951314184 ...
+warning: in the working copy of '.claude/settings.local.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.claude/skills/qlib-assistant/skill.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.claude/skills/qlib-helper/manifest.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.idea/workspace.xml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'CLAUDE.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'catboost_info/catboost_training.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'catboost_info/learn_error.tsv', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'catboost_info/test_error.tsv', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'catboost_info/time_left.tsv', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'handledata/scale_fund_holdings.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'my_work/config/config.yaml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'my_work/main.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'my_work/src/analyzer.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'my_work/src/config_loader.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'my_work/src/db_reader.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'my_work/src/factor_engine.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'my_work/src/fund_backtest.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'my_work/src/fund_mapper.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'my_work/src/model_runner.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'my_work/src/pipeline.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'todo/model_config.yaml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'todo/my_alpha.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'todo/my_alpha101.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'todo/my_alpha158_101.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'todo/src/factor_engine.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'todo/src/pipeline.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'todo/妯″瀷缁煎悎鍒嗘瀽鎶ュ憡.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tools/qlib_workflow_skill_README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'verify_fix.py', LF will be replaced by CRLF the next time Git touches it
+E: unsupported filetype C:\Users\user\AppData\Local\Temp/git-blob-a35716/~$qlib鍥犲瓙.docx
+fatal: unable to read files to diff
+[39048:MainThread](2026-07-08 10:03:44,745) INFO - qlib.workflow - [recorder.py:378] - Fail to log the uncommitted code of $CWD(D:\pythonsrc\qlib) when run git diff.
+E: unsupported filetype .claude/skills/qlib-helper/references/dependencies/dependency_graph.dot
+fatal: unable to read files to diff
+[39048:MainThread](2026-07-08 10:03:45,662) INFO - qlib.workflow - [recorder.py:378] - Fail to log the uncommitted code of $CWD(D:\pythonsrc\qlib) when run git diff --cached.
+[39048:MainThread](2026-07-08 10:03:46,844) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 20]: train_loss 1.295223, valid_loss 1.091319, train_metric nan, valid_metric 0.013938
+[39048:MainThread](2026-07-08 10:03:46,845) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from inf to 1.091319, save checkpoint.
+[39048:MainThread](2026-07-08 10:03:47,982) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 40]: train_loss 1.102495, valid_loss 1.032917, train_metric nan, valid_metric -0.000251
+[39048:MainThread](2026-07-08 10:03:47,983) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.091319 to 1.032917, save checkpoint.
+[39048:MainThread](2026-07-08 10:03:49,115) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 60]: train_loss 1.059129, valid_loss 1.016859, train_metric nan, valid_metric 0.016108
+[39048:MainThread](2026-07-08 10:03:49,116) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.032917 to 1.016859, save checkpoint.
+[39048:MainThread](2026-07-08 10:03:50,244) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 80]: train_loss 1.052487, valid_loss 1.013670, train_metric nan, valid_metric 0.015280
+[39048:MainThread](2026-07-08 10:03:50,245) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.016859 to 1.013670, save checkpoint.
+[39048:MainThread](2026-07-08 10:03:51,335) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 100]: train_loss 1.033104, valid_loss 1.009371, train_metric nan, valid_metric 0.019903
+[39048:MainThread](2026-07-08 10:03:51,336) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.013670 to 1.009371, save checkpoint.
+[39048:MainThread](2026-07-08 10:03:52,417) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 120]: train_loss 1.027925, valid_loss 1.009227, train_metric nan, valid_metric 0.013240
+[39048:MainThread](2026-07-08 10:03:52,418) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.009371 to 1.009227, save checkpoint.
+[39048:MainThread](2026-07-08 10:03:53,548) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 140]: train_loss 1.013379, valid_loss 1.007600, train_metric nan, valid_metric 0.015819
+[39048:MainThread](2026-07-08 10:03:53,549) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.009227 to 1.007600, save checkpoint.
+[39048:MainThread](2026-07-08 10:03:54,600) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 160]: train_loss 1.007140, valid_loss 1.006909, train_metric nan, valid_metric 0.016267
+[39048:MainThread](2026-07-08 10:03:54,601) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.007600 to 1.006909, save checkpoint.
+[39048:MainThread](2026-07-08 10:03:55,723) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 180]: train_loss 1.008087, valid_loss 1.007045, train_metric nan, valid_metric 0.022418
+[39048:MainThread](2026-07-08 10:03:56,864) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 200]: train_loss 1.008416, valid_loss 1.005169, train_metric nan, valid_metric 0.016163
+[39048:MainThread](2026-07-08 10:03:56,865) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.006909 to 1.005169, save checkpoint.
+[39048:MainThread](2026-07-08 10:03:57,944) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 220]: train_loss 1.010485, valid_loss 1.004600, train_metric nan, valid_metric 0.028328
+[39048:MainThread](2026-07-08 10:03:57,945) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.005169 to 1.004600, save checkpoint.
+[39048:MainThread](2026-07-08 10:03:59,021) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 240]: train_loss 1.014431, valid_loss 1.001847, train_metric nan, valid_metric 0.030298
+[39048:MainThread](2026-07-08 10:03:59,022) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.004600 to 1.001847, save checkpoint.
+[39048:MainThread](2026-07-08 10:04:00,104) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 260]: train_loss 0.999769, valid_loss 1.003400, train_metric nan, valid_metric 0.034545
+[39048:MainThread](2026-07-08 10:04:01,197) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 280]: train_loss 0.999764, valid_loss 1.001261, train_metric nan, valid_metric 0.027454
+[39048:MainThread](2026-07-08 10:04:01,198) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.001847 to 1.001261, save checkpoint.
+[39048:MainThread](2026-07-08 10:04:02,336) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 300]: train_loss 0.997243, valid_loss 1.001242, train_metric nan, valid_metric 0.036195
+[39048:MainThread](2026-07-08 10:04:02,337) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.001261 to 1.001242, save checkpoint.
+[39048:MainThread](2026-07-08 10:04:03,466) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 320]: train_loss 0.991964, valid_loss 1.002487, train_metric nan, valid_metric 0.037030
+[39048:MainThread](2026-07-08 10:04:04,503) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 340]: train_loss 0.995758, valid_loss 1.000471, train_metric nan, valid_metric 0.029826
+[39048:MainThread](2026-07-08 10:04:04,504) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.001242 to 1.000471, save checkpoint.
+[39048:MainThread](2026-07-08 10:04:05,596) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 360]: train_loss 0.997790, valid_loss 1.001465, train_metric nan, valid_metric 0.026484
+[39048:MainThread](2026-07-08 10:04:06,684) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 380]: train_loss 0.995671, valid_loss 1.001776, train_metric nan, valid_metric 0.035544
+[39048:MainThread](2026-07-08 10:04:07,860) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 400]: train_loss 0.991117, valid_loss 1.002679, train_metric nan, valid_metric 0.037518
+[39048:MainThread](2026-07-08 10:04:08,934) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 420]: train_loss 0.997747, valid_loss 0.998779, train_metric nan, valid_metric 0.046622
+[39048:MainThread](2026-07-08 10:04:08,935) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.000471 to 0.998779, save checkpoint.
+[39048:MainThread](2026-07-08 10:04:10,045) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 440]: train_loss 0.989054, valid_loss 0.999669, train_metric nan, valid_metric 0.043335
+[39048:MainThread](2026-07-08 10:04:11,137) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 460]: train_loss 1.014516, valid_loss 0.998260, train_metric nan, valid_metric 0.041839
+[39048:MainThread](2026-07-08 10:04:11,138) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 0.998779 to 0.998260, save checkpoint.
+[39048:MainThread](2026-07-08 10:04:12,283) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 480]: train_loss 0.997173, valid_loss 0.998491, train_metric nan, valid_metric 0.046818
+[39048:MainThread](2026-07-08 10:04:13,407) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 500]: train_loss 0.993829, valid_loss 0.997613, train_metric nan, valid_metric 0.050323
+[39048:MainThread](2026-07-08 10:04:13,408) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 0.998260 to 0.997613, save checkpoint.
+[39048:MainThread](2026-07-08 10:04:14,545) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 520]: train_loss 0.990518, valid_loss 1.000232, train_metric nan, valid_metric 0.032549
+[39048:MainThread](2026-07-08 10:04:15,691) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 540]: train_loss 0.991512, valid_loss 0.999140, train_metric nan, valid_metric 0.041599
+[39048:MainThread](2026-07-08 10:04:16,850) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 560]: train_loss 0.986798, valid_loss 0.999029, train_metric nan, valid_metric 0.041478
+[39048:MainThread](2026-07-08 10:04:17,977) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 580]: train_loss 0.987783, valid_loss 0.998685, train_metric nan, valid_metric 0.047583
+[39048:MainThread](2026-07-08 10:04:19,047) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 600]: train_loss 0.990828, valid_loss 0.998203, train_metric nan, valid_metric 0.044546
+[39048:MainThread](2026-07-08 10:04:20,188) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 620]: train_loss 1.003205, valid_loss 0.999691, train_metric nan, valid_metric 0.040852
+[39048:MainThread](2026-07-08 10:04:21,347) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 640]: train_loss 0.997555, valid_loss 0.998036, train_metric nan, valid_metric 0.042602
+[39048:MainThread](2026-07-08 10:04:22,506) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 660]: train_loss 0.988512, valid_loss 1.000213, train_metric nan, valid_metric 0.042182
+[39048:MainThread](2026-07-08 10:04:23,609) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 680]: train_loss 0.993163, valid_loss 0.999128, train_metric nan, valid_metric 0.037463
+[39048:MainThread](2026-07-08 10:04:24,697) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 700]: train_loss 0.982319, valid_loss 0.998926, train_metric nan, valid_metric 0.042008
+[39048:MainThread](2026-07-08 10:04:25,766) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 720]: train_loss 0.971233, valid_loss 0.999931, train_metric nan, valid_metric 0.037672
+[39048:MainThread](2026-07-08 10:04:26,886) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 740]: train_loss 0.983231, valid_loss 1.000592, train_metric nan, valid_metric 0.042775
+[39048:MainThread](2026-07-08 10:04:28,043) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 760]: train_loss 0.989592, valid_loss 1.000553, train_metric nan, valid_metric 0.043590
+[39048:MainThread](2026-07-08 10:04:29,139) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 780]: train_loss 0.978431, valid_loss 1.000365, train_metric nan, valid_metric 0.037191
+[39048:MainThread](2026-07-08 10:04:30,225) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 800]: train_loss 0.990685, valid_loss 0.999639, train_metric nan, valid_metric 0.043899
+[39048:MainThread](2026-07-08 10:04:31,355) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 820]: train_loss 0.978682, valid_loss 1.000348, train_metric nan, valid_metric 0.043284
+[39048:MainThread](2026-07-08 10:04:32,457) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 840]: train_loss 0.990213, valid_loss 0.998723, train_metric nan, valid_metric 0.048813
+[39048:MainThread](2026-07-08 10:04:33,511) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 860]: train_loss 0.979963, valid_loss 0.998897, train_metric nan, valid_metric 0.042897
+[39048:MainThread](2026-07-08 10:04:34,623) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 880]: train_loss 0.979957, valid_loss 0.999796, train_metric nan, valid_metric 0.047159
+[39048:MainThread](2026-07-08 10:04:35,705) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 900]: train_loss 0.979911, valid_loss 1.000556, train_metric nan, valid_metric 0.040977
+[39048:MainThread](2026-07-08 10:04:36,778) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 920]: train_loss 0.983283, valid_loss 1.001040, train_metric nan, valid_metric 0.030221
+[39048:MainThread](2026-07-08 10:04:37,904) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 940]: train_loss 0.975522, valid_loss 1.001657, train_metric nan, valid_metric 0.045985
+[39048:MainThread](2026-07-08 10:04:39,000) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 960]: train_loss 0.983485, valid_loss 1.001278, train_metric nan, valid_metric 0.034965
+[39048:MainThread](2026-07-08 10:04:40,129) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 980]: train_loss 0.993471, valid_loss 0.999703, train_metric nan, valid_metric 0.043235
+[39048:MainThread](2026-07-08 10:04:41,216) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1000]: train_loss 0.980445, valid_loss 0.998597, train_metric nan, valid_metric 0.045605
+[39048:MainThread](2026-07-08 10:04:42,368) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1020]: train_loss 0.982604, valid_loss 0.999719, train_metric nan, valid_metric 0.041394
+[39048:MainThread](2026-07-08 10:04:43,478) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1040]: train_loss 0.969638, valid_loss 0.999137, train_metric nan, valid_metric 0.043523
+[39048:MainThread](2026-07-08 10:04:44,555) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1060]: train_loss 0.977175, valid_loss 1.000503, train_metric nan, valid_metric 0.047061
+[39048:MainThread](2026-07-08 10:04:45,614) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1080]: train_loss 0.993522, valid_loss 0.998561, train_metric nan, valid_metric 0.047259
+[39048:MainThread](2026-07-08 10:04:46,687) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1100]: train_loss 0.984159, valid_loss 1.000352, train_metric nan, valid_metric 0.044380
+[39048:MainThread](2026-07-08 10:04:47,767) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1120]: train_loss 0.995464, valid_loss 1.001817, train_metric nan, valid_metric 0.037568
+[39048:MainThread](2026-07-08 10:04:48,864) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1140]: train_loss 0.981675, valid_loss 1.000072, train_metric nan, valid_metric 0.050814
+[39048:MainThread](2026-07-08 10:04:50,020) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1160]: train_loss 0.973315, valid_loss 1.000707, train_metric nan, valid_metric 0.039568
+[39048:MainThread](2026-07-08 10:04:51,152) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1180]: train_loss 0.993807, valid_loss 1.000001, train_metric nan, valid_metric 0.045792
+[39048:MainThread](2026-07-08 10:04:52,242) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1200]: train_loss 0.992498, valid_loss 1.000773, train_metric nan, valid_metric 0.041621
+[39048:MainThread](2026-07-08 10:04:53,303) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1220]: train_loss 0.980072, valid_loss 0.999844, train_metric nan, valid_metric 0.042674
+[39048:MainThread](2026-07-08 10:04:54,371) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1240]: train_loss 0.982760, valid_loss 1.000298, train_metric nan, valid_metric 0.042814
+[39048:MainThread](2026-07-08 10:04:55,515) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1260]: train_loss 0.981617, valid_loss 1.000986, train_metric nan, valid_metric 0.044244
+[39048:MainThread](2026-07-08 10:04:56,652) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1280]: train_loss 0.979075, valid_loss 1.000528, train_metric nan, valid_metric 0.045195
+[39048:MainThread](2026-07-08 10:04:57,799) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1300]: train_loss 0.977313, valid_loss 1.001431, train_metric nan, valid_metric 0.047884
+[39048:MainThread](2026-07-08 10:04:58,840) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1320]: train_loss 0.977275, valid_loss 1.000887, train_metric nan, valid_metric 0.046755
+[39048:MainThread](2026-07-08 10:04:59,923) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1340]: train_loss 0.987460, valid_loss 1.000193, train_metric nan, valid_metric 0.045991
+[39048:MainThread](2026-07-08 10:05:01,032) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1360]: train_loss 0.982968, valid_loss 0.999122, train_metric nan, valid_metric 0.052338
+[39048:MainThread](2026-07-08 10:05:02,111) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1380]: train_loss 0.984434, valid_loss 1.000031, train_metric nan, valid_metric 0.048767
+[39048:MainThread](2026-07-08 10:05:03,218) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1400]: train_loss 0.973933, valid_loss 1.000981, train_metric nan, valid_metric 0.046363
+[39048:MainThread](2026-07-08 10:05:04,312) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1420]: train_loss 0.979303, valid_loss 1.000048, train_metric nan, valid_metric 0.045363
+[39048:MainThread](2026-07-08 10:05:05,390) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1440]: train_loss 0.981578, valid_loss 1.001552, train_metric nan, valid_metric 0.044388
+[39048:MainThread](2026-07-08 10:05:06,491) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1460]: train_loss 0.979380, valid_loss 0.999612, train_metric nan, valid_metric 0.045979
+[39048:MainThread](2026-07-08 10:05:07,522) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1480]: train_loss 0.982802, valid_loss 1.000040, train_metric nan, valid_metric 0.046681
+[39048:MainThread](2026-07-08 10:05:08,608) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1500]: train_loss 0.985840, valid_loss 0.999873, train_metric nan, valid_metric 0.047170
+[39048:MainThread](2026-07-08 10:05:08,610) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:243] - 	early stop
+  模型已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_pred5d\model.pkl
+  预测中...
+  已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_pred5d\pred_label.csv
+  回测中...
+[39048:MainThread](2026-07-08 10:05:10,477) WARNING - qlib.BaseExecutor - [executor.py:121] - `common_infra` is not set for <qlib.backtest.executor.SimulatorExecutor object at 0x000001A48B934790>
+[39048:MainThread](2026-07-08 10:05:10,486) INFO - qlib.backtest caller - [__init__.py:93] - Create new exchange
+[39048:MainThread](2026-07-08 10:06:59,140) WARNING - qlib.online operator - [exchange.py:219] - $close field data contains nan.
+[39048:MainThread](2026-07-08 10:06:59,142) WARNING - qlib.online operator - [exchange.py:219] - $close field data contains nan.
+backtest loop:   0%|          | 0/235 [00:00<?, ?it/s]backtest loop:   1%|▏         | 3/235 [00:00<00:42,  5.41it/s]backtest loop:   2%|▏         | 5/235 [00:00<00:27,  8.30it/s]backtest loop:   4%|▍         | 10/235 [00:00<00:13, 16.97it/s]backtest loop:   6%|▌         | 14/235 [00:00<00:10, 21.88it/s]backtest loop:   8%|▊         | 19/235 [00:01<00:08, 26.54it/s]backtest loop:  10%|█         | 24/235 [00:01<00:07, 29.46it/s]backtest loop:  12%|█▏        | 29/235 [00:01<00:06, 33.38it/s]backtest loop:  14%|█▍        | 34/235 [00:01<00:06, 33.22it/s]backtest loop:  17%|█▋        | 39/235 [00:01<00:06, 31.75it/s]backtest loop:  19%|█▊        | 44/235 [00:01<00:06, 30.91it/s]backtest loop:  21%|██        | 49/235 [00:01<00:06, 30.37it/s]backtest loop:  23%|██▎       | 54/235 [00:02<00:05, 32.93it/s]backtest loop:  25%|██▌       | 59/235 [00:02<00:05, 31.52it/s]backtest loop:  27%|██▋       | 64/235 [00:02<00:05, 32.61it/s]backtest loop:  29%|██▉       | 68/235 [00:02<00:04, 33.80it/s]backtest loop:  31%|███       | 72/235 [00:02<00:04, 34.86it/s]backtest loop:  32%|███▏      | 76/235 [00:02<00:04, 33.77it/s]backtest loop:  34%|███▍      | 80/235 [00:02<00:04, 33.28it/s]backtest loop:  36%|███▌      | 84/235 [00:02<00:04, 32.74it/s]backtest loop:  37%|███▋      | 88/235 [00:03<00:04, 32.52it/s]backtest loop:  40%|███▉      | 93/235 [00:03<00:04, 33.71it/s]backtest loop:  42%|████▏     | 98/235 [00:03<00:04, 33.20it/s]backtest loop:  44%|████▍     | 103/235 [00:03<00:03, 33.95it/s]backtest loop:  46%|████▌     | 108/235 [00:03<00:03, 35.79it/s]backtest loop:  48%|████▊     | 113/235 [00:03<00:03, 37.34it/s]backtest loop:  50%|█████     | 118/235 [00:03<00:03, 36.01it/s]backtest loop:  52%|█████▏    | 123/235 [00:04<00:03, 35.76it/s]backtest loop:  54%|█████▍    | 127/235 [00:04<00:03, 35.67it/s]backtest loop:  56%|█████▌    | 131/235 [00:04<00:03, 32.70it/s]backtest loop:  58%|█████▊    | 136/235 [00:04<00:03, 32.55it/s]backtest loop:  60%|██████    | 141/235 [00:04<00:02, 33.50it/s]backtest loop:  62%|██████▏   | 146/235 [00:04<00:02, 34.36it/s]backtest loop:  64%|██████▍   | 151/235 [00:04<00:02, 36.70it/s]backtest loop:  66%|██████▋   | 156/235 [00:05<00:02, 33.91it/s]backtest loop:  68%|██████▊   | 160/235 [00:05<00:02, 33.54it/s]backtest loop:  70%|███████   | 165/235 [00:05<00:02, 32.05it/s]backtest loop:  72%|███████▏  | 170/235 [00:05<00:02, 31.24it/s]backtest loop:  74%|███████▍  | 175/235 [00:05<00:01, 30.37it/s]backtest loop:  77%|███████▋  | 180/235 [00:05<00:01, 29.75it/s]backtest loop:  78%|███████▊  | 184/235 [00:05<00:01, 31.79it/s]backtest loop:  80%|████████  | 188/235 [00:06<00:01, 30.05it/s]backtest loop:  82%|████████▏ | 192/235 [00:06<00:01, 29.26it/s]backtest loop:  83%|████████▎ | 195/235 [00:06<00:01, 28.66it/s]backtest loop:  85%|████████▍ | 199/235 [00:06<00:01, 28.02it/s]backtest loop:  86%|████████▋ | 203/235 [00:06<00:01, 27.65it/s]backtest loop:  88%|████████▊ | 206/235 [00:06<00:01, 26.89it/s]backtest loop:  90%|████████▉ | 211/235 [00:06<00:00, 27.71it/s]backtest loop:  92%|█████████▏| 216/235 [00:07<00:00, 28.84it/s]backtest loop:  94%|█████████▍| 221/235 [00:07<00:00, 31.05it/s]backtest loop:  96%|█████████▌| 226/235 [00:07<00:00, 30.43it/s]backtest loop:  98%|█████████▊| 231/235 [00:07<00:00, 30.03it/s]backtest loop: 100%|██████████| 235/235 [00:07<00:00, 29.17it/s]backtest loop: 100%|██████████| 235/235 [00:07<00:00, 30.32it/s]
+  回测报告已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_pred5d\report_normal_df.csv
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_pred5d\cumulative_return.png
+  计算IC/ICIR...
+  已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_pred5d\ic_analysis.json
+  [缓存] 加载IC衰减分析: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_pred5d\ic_decay.json
+  已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_pred5d\accuracy_analysis.json
+  计算因子重要性...
+  特征数: 158
+  已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_pred5d\factor_importance.png
+  [MLP(Alpha158)] 完成!
+  ── MLP(Alpha158) 关键指标 (pred_days=5) ──
+  IC均值: -0.0083  ICIR: -0.09  Rank_IC均值: 0.0033
+  年化收益: 184.42%  夏普: 4.34  最大回撤: -11.23%
+  Top10%准确率: 54.5%  Top30%准确率: 55.2%  全量准确率: 48.1%
+  IC衰减: 峰值在5日(IC=0.0116)  20日IC=-0.0072
+  [强制重新训练] 清除 MLP(Alpha158_101) 缓存...
+
+============================================================
+  [MLP] 因子库=Alpha158_101  pred_days=5
+============================================================
+  [d_feat] DNNModelPytorch on Alpha158_101: input_dim=239
+  [processors] DNNModelPytorch on Alpha158_101: 合并 extra_infer_processors ['RobustZScoreNorm']
+  初始化数据集...
+[39048:MainThread](2026-07-08 10:11:14,901) INFO - qlib.timer - [log.py:127] - Time cost: 218.833s | Loading data Done
+[39048:MainThread](2026-07-08 10:11:15,922) INFO - qlib.timer - [log.py:127] - Time cost: 0.204s | DropCol Done
+[39048:MainThread](2026-07-08 10:11:23,849) INFO - qlib.timer - [log.py:127] - Time cost: 7.926s | RobustZScoreNorm Done
+[39048:MainThread](2026-07-08 10:17:48,794) INFO - qlib.timer - [log.py:127] - Time cost: 384.945s | CSZFillna Done
+[39048:MainThread](2026-07-08 10:17:50,175) INFO - qlib.timer - [log.py:127] - Time cost: 0.268s | DropCol Done
+[39048:MainThread](2026-07-08 10:18:02,291) INFO - qlib.timer - [log.py:127] - Time cost: 12.115s | RobustZScoreNorm Done
+[39048:MainThread](2026-07-08 10:18:04,782) INFO - qlib.timer - [log.py:127] - Time cost: 2.489s | DropnaProcessor Done
+[39048:MainThread](2026-07-08 10:18:05,624) INFO - qlib.timer - [log.py:127] - Time cost: 0.841s | DropnaLabel Done
+[39048:MainThread](2026-07-08 10:18:10,384) INFO - qlib.timer - [log.py:127] - Time cost: 4.759s | CSZScoreNorm Done
+[39048:MainThread](2026-07-08 10:18:10,491) INFO - qlib.timer - [log.py:127] - Time cost: 415.588s | fit & process data Done
+[39048:MainThread](2026-07-08 10:18:10,492) INFO - qlib.timer - [log.py:127] - Time cost: 634.423s | Init data Done
+  训练模型...
+[39048:MainThread](2026-07-08 10:18:10,494) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:82] - DNN pytorch version...
+[39048:MainThread](2026-07-08 10:18:10,496) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:104] - DNN parameters setting:
+lr : 0.002
+max_steps : 8000
+batch_size : 8192
+early_stop_rounds : 50
+eval_steps : 20
+optimizer : adam
+loss_type : mse
+seed : None
+device : cuda:0
+use_GPU : True
+weight_decay : 0.0002
+enable data parall : False
+pt_model_uri: qlib.contrib.model.pytorch_nn.Net
+pt_model_kwargs: {'input_dim': 239}
+[39048:MainThread](2026-07-08 10:18:10,500) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:138] - model:
+Net(
+  (dnn_layers): ModuleList(
+    (0): Dropout(p=0.05, inplace=False)
+    (1): Sequential(
+      (0): Linear(in_features=239, out_features=256, bias=True)
+      (1): BatchNorm1d(256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (2): LeakyReLU(negative_slope=0.1)
+    )
+    (2): Dropout(p=0.05, inplace=False)
+    (3): Linear(in_features=256, out_features=1, bias=True)
+  )
+)
+[39048:MainThread](2026-07-08 10:18:10,501) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:139] - model size: 0.0593 MB
+[39048:MainThread](2026-07-08 10:18:13,945) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:234] - training...
+[39048:MainThread](2026-07-08 10:18:15,149) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 20]: train_loss 1.395511, valid_loss 1.111809, train_metric nan, valid_metric 0.013462
+[39048:MainThread](2026-07-08 10:18:15,151) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from inf to 1.111809, save checkpoint.
+[39048:MainThread](2026-07-08 10:18:16,337) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 40]: train_loss 1.122510, valid_loss 1.055348, train_metric nan, valid_metric 0.024181
+[39048:MainThread](2026-07-08 10:18:16,338) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.111809 to 1.055348, save checkpoint.
+[39048:MainThread](2026-07-08 10:18:17,533) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 60]: train_loss 1.076760, valid_loss 1.026779, train_metric nan, valid_metric 0.018546
+[39048:MainThread](2026-07-08 10:18:17,534) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.055348 to 1.026779, save checkpoint.
+[39048:MainThread](2026-07-08 10:18:18,695) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 80]: train_loss 1.040224, valid_loss 1.023790, train_metric nan, valid_metric 0.019105
+[39048:MainThread](2026-07-08 10:18:18,697) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.026779 to 1.023790, save checkpoint.
+[39048:MainThread](2026-07-08 10:18:19,827) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 100]: train_loss 1.037045, valid_loss 1.014768, train_metric nan, valid_metric 0.020130
+[39048:MainThread](2026-07-08 10:18:19,828) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.023790 to 1.014768, save checkpoint.
+[39048:MainThread](2026-07-08 10:18:20,999) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 120]: train_loss 1.023224, valid_loss 1.014120, train_metric nan, valid_metric 0.019237
+[39048:MainThread](2026-07-08 10:18:21,000) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.014768 to 1.014120, save checkpoint.
+[39048:MainThread](2026-07-08 10:18:22,047) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 140]: train_loss 1.027660, valid_loss 1.014255, train_metric nan, valid_metric 0.009196
+[39048:MainThread](2026-07-08 10:18:23,139) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 160]: train_loss 1.012377, valid_loss 1.012627, train_metric nan, valid_metric 0.021271
+[39048:MainThread](2026-07-08 10:18:23,140) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.014120 to 1.012627, save checkpoint.
+[39048:MainThread](2026-07-08 10:18:24,216) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 180]: train_loss 1.014381, valid_loss 1.009895, train_metric nan, valid_metric 0.018938
+[39048:MainThread](2026-07-08 10:18:24,217) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.012627 to 1.009895, save checkpoint.
+[39048:MainThread](2026-07-08 10:18:25,319) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 200]: train_loss 1.012188, valid_loss 1.008849, train_metric nan, valid_metric 0.025283
+[39048:MainThread](2026-07-08 10:18:25,321) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.009895 to 1.008849, save checkpoint.
+[39048:MainThread](2026-07-08 10:18:26,485) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 220]: train_loss 1.004416, valid_loss 1.010436, train_metric nan, valid_metric 0.013773
+[39048:MainThread](2026-07-08 10:18:27,540) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 240]: train_loss 0.997648, valid_loss 1.007709, train_metric nan, valid_metric 0.018817
+[39048:MainThread](2026-07-08 10:18:27,541) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.008849 to 1.007709, save checkpoint.
+[39048:MainThread](2026-07-08 10:18:28,707) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 260]: train_loss 0.995500, valid_loss 1.003799, train_metric nan, valid_metric 0.034655
+[39048:MainThread](2026-07-08 10:18:28,708) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.007709 to 1.003799, save checkpoint.
+[39048:MainThread](2026-07-08 10:18:29,859) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 280]: train_loss 0.982377, valid_loss 1.006599, train_metric nan, valid_metric 0.021763
+[39048:MainThread](2026-07-08 10:18:30,985) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 300]: train_loss 0.994873, valid_loss 1.005657, train_metric nan, valid_metric 0.034511
+[39048:MainThread](2026-07-08 10:18:32,110) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 320]: train_loss 0.988932, valid_loss 1.003614, train_metric nan, valid_metric 0.029531
+[39048:MainThread](2026-07-08 10:18:32,112) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.003799 to 1.003614, save checkpoint.
+[39048:MainThread](2026-07-08 10:18:33,394) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 340]: train_loss 0.985347, valid_loss 1.007376, train_metric nan, valid_metric 0.020955
+[39048:MainThread](2026-07-08 10:18:34,561) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 360]: train_loss 0.988780, valid_loss 1.008808, train_metric nan, valid_metric 0.014660
+[39048:MainThread](2026-07-08 10:18:35,717) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 380]: train_loss 0.975667, valid_loss 1.002721, train_metric nan, valid_metric 0.036185
+[39048:MainThread](2026-07-08 10:18:35,719) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:311] - 	valid loss update from 1.003614 to 1.002721, save checkpoint.
+[39048:MainThread](2026-07-08 10:18:36,842) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 400]: train_loss 0.975682, valid_loss 1.008158, train_metric nan, valid_metric 0.024617
+[39048:MainThread](2026-07-08 10:18:37,963) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 420]: train_loss 0.978140, valid_loss 1.007378, train_metric nan, valid_metric 0.033592
+[39048:MainThread](2026-07-08 10:18:39,079) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 440]: train_loss 0.988675, valid_loss 1.006141, train_metric nan, valid_metric 0.031838
+[39048:MainThread](2026-07-08 10:18:40,231) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 460]: train_loss 0.971546, valid_loss 1.004170, train_metric nan, valid_metric 0.034726
+[39048:MainThread](2026-07-08 10:18:41,367) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 480]: train_loss 0.970294, valid_loss 1.002947, train_metric nan, valid_metric 0.028408
+[39048:MainThread](2026-07-08 10:18:42,542) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 500]: train_loss 0.974445, valid_loss 1.008867, train_metric nan, valid_metric 0.020846
+[39048:MainThread](2026-07-08 10:18:43,702) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 520]: train_loss 0.975318, valid_loss 1.005988, train_metric nan, valid_metric 0.034860
+[39048:MainThread](2026-07-08 10:18:44,807) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 540]: train_loss 0.968916, valid_loss 1.006793, train_metric nan, valid_metric 0.023926
+[39048:MainThread](2026-07-08 10:18:45,937) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 560]: train_loss 0.969098, valid_loss 1.003154, train_metric nan, valid_metric 0.037038
+[39048:MainThread](2026-07-08 10:18:47,018) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 580]: train_loss 0.966433, valid_loss 1.003275, train_metric nan, valid_metric 0.030975
+[39048:MainThread](2026-07-08 10:18:48,103) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 600]: train_loss 0.962162, valid_loss 1.007880, train_metric nan, valid_metric 0.030895
+[39048:MainThread](2026-07-08 10:18:49,196) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 620]: train_loss 0.976311, valid_loss 1.004690, train_metric nan, valid_metric 0.029221
+[39048:MainThread](2026-07-08 10:18:50,239) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 640]: train_loss 0.959212, valid_loss 1.007421, train_metric nan, valid_metric 0.019049
+[39048:MainThread](2026-07-08 10:18:51,384) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 660]: train_loss 0.954329, valid_loss 1.008803, train_metric nan, valid_metric 0.026090
+[39048:MainThread](2026-07-08 10:18:52,398) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 680]: train_loss 0.956354, valid_loss 1.008431, train_metric nan, valid_metric 0.034843
+[39048:MainThread](2026-07-08 10:18:53,452) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 700]: train_loss 0.962210, valid_loss 1.004119, train_metric nan, valid_metric 0.034067
+[39048:MainThread](2026-07-08 10:18:54,502) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 720]: train_loss 0.964179, valid_loss 1.008211, train_metric nan, valid_metric 0.023920
+[39048:MainThread](2026-07-08 10:18:55,460) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 740]: train_loss 0.975615, valid_loss 1.008507, train_metric nan, valid_metric 0.037109
+[39048:MainThread](2026-07-08 10:18:56,518) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 760]: train_loss 0.964406, valid_loss 1.009925, train_metric nan, valid_metric 0.025958
+[39048:MainThread](2026-07-08 10:18:57,510) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 780]: train_loss 0.975473, valid_loss 1.003900, train_metric nan, valid_metric 0.040875
+[39048:MainThread](2026-07-08 10:18:58,606) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 800]: train_loss 0.952998, valid_loss 1.008268, train_metric nan, valid_metric 0.027080
+[39048:MainThread](2026-07-08 10:18:59,674) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 820]: train_loss 0.965728, valid_loss 1.007667, train_metric nan, valid_metric 0.031645
+[39048:MainThread](2026-07-08 10:19:00,742) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 840]: train_loss 0.962255, valid_loss 1.006149, train_metric nan, valid_metric 0.032690
+[39048:MainThread](2026-07-08 10:19:01,804) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 860]: train_loss 0.963365, valid_loss 1.006479, train_metric nan, valid_metric 0.037399
+[39048:MainThread](2026-07-08 10:19:02,920) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 880]: train_loss 0.961755, valid_loss 1.007383, train_metric nan, valid_metric 0.036858
+[39048:MainThread](2026-07-08 10:19:03,877) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 900]: train_loss 0.972197, valid_loss 1.009728, train_metric nan, valid_metric 0.023336
+[39048:MainThread](2026-07-08 10:19:04,970) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 920]: train_loss 0.962942, valid_loss 1.007591, train_metric nan, valid_metric 0.035013
+[39048:MainThread](2026-07-08 10:19:05,990) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 940]: train_loss 0.956501, valid_loss 1.008455, train_metric nan, valid_metric 0.034436
+[39048:MainThread](2026-07-08 10:19:07,077) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 960]: train_loss 0.963856, valid_loss 1.007460, train_metric nan, valid_metric 0.032249
+[39048:MainThread](2026-07-08 10:19:08,135) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 980]: train_loss 0.953262, valid_loss 1.009728, train_metric nan, valid_metric 0.032061
+[39048:MainThread](2026-07-08 10:19:09,219) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1000]: train_loss 0.954727, valid_loss 1.007360, train_metric nan, valid_metric 0.038819
+[39048:MainThread](2026-07-08 10:19:10,315) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1020]: train_loss 0.951287, valid_loss 1.008482, train_metric nan, valid_metric 0.034867
+[39048:MainThread](2026-07-08 10:19:11,454) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1040]: train_loss 0.952104, valid_loss 1.010105, train_metric nan, valid_metric 0.025582
+[39048:MainThread](2026-07-08 10:19:12,506) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1060]: train_loss 0.962327, valid_loss 1.010446, train_metric nan, valid_metric 0.028682
+[39048:MainThread](2026-07-08 10:19:13,717) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1080]: train_loss 0.955399, valid_loss 1.008579, train_metric nan, valid_metric 0.031678
+[39048:MainThread](2026-07-08 10:19:14,783) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1100]: train_loss 0.960484, valid_loss 1.007730, train_metric nan, valid_metric 0.031424
+[39048:MainThread](2026-07-08 10:19:15,849) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1120]: train_loss 0.949482, valid_loss 1.006579, train_metric nan, valid_metric 0.037057
+[39048:MainThread](2026-07-08 10:19:17,009) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1140]: train_loss 0.952973, valid_loss 1.010580, train_metric nan, valid_metric 0.033362
+[39048:MainThread](2026-07-08 10:19:17,939) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1160]: train_loss 0.952555, valid_loss 1.008589, train_metric nan, valid_metric 0.031555
+[39048:MainThread](2026-07-08 10:19:18,951) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1180]: train_loss 0.962346, valid_loss 1.008924, train_metric nan, valid_metric 0.035852
+[39048:MainThread](2026-07-08 10:19:19,999) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1200]: train_loss 0.960633, valid_loss 1.010403, train_metric nan, valid_metric 0.029703
+[39048:MainThread](2026-07-08 10:19:20,967) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1220]: train_loss 0.950912, valid_loss 1.011575, train_metric nan, valid_metric 0.027837
+[39048:MainThread](2026-07-08 10:19:22,055) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1240]: train_loss 0.961252, valid_loss 1.012024, train_metric nan, valid_metric 0.026900
+[39048:MainThread](2026-07-08 10:19:22,977) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1260]: train_loss 0.957401, valid_loss 1.011807, train_metric nan, valid_metric 0.028646
+[39048:MainThread](2026-07-08 10:19:24,065) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1280]: train_loss 0.958478, valid_loss 1.010403, train_metric nan, valid_metric 0.028760
+[39048:MainThread](2026-07-08 10:19:25,123) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1300]: train_loss 0.954754, valid_loss 1.009800, train_metric nan, valid_metric 0.031276
+[39048:MainThread](2026-07-08 10:19:26,195) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1320]: train_loss 0.953989, valid_loss 1.010881, train_metric nan, valid_metric 0.030653
+[39048:MainThread](2026-07-08 10:19:27,221) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1340]: train_loss 0.954467, valid_loss 1.011127, train_metric nan, valid_metric 0.027563
+[39048:MainThread](2026-07-08 10:19:28,187) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1360]: train_loss 0.952217, valid_loss 1.009482, train_metric nan, valid_metric 0.032905
+[39048:MainThread](2026-07-08 10:19:29,256) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:304] - [Step 1380]: train_loss 0.958485, valid_loss 1.009670, train_metric nan, valid_metric 0.030599
+[39048:MainThread](2026-07-08 10:19:29,258) INFO - qlib.DNNModelPytorch - [pytorch_nn.py:243] - 	early stop
+  模型已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_101_pred5d\model.pkl
+  预测中...
+  已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_101_pred5d\pred_label.csv
+  回测中...
+[39048:MainThread](2026-07-08 10:19:31,092) WARNING - qlib.BaseExecutor - [executor.py:121] - `common_infra` is not set for <qlib.backtest.executor.SimulatorExecutor object at 0x000001A487E38610>
+[39048:MainThread](2026-07-08 10:19:31,100) INFO - qlib.backtest caller - [__init__.py:93] - Create new exchange
+[39048:MainThread](2026-07-08 10:21:18,574) WARNING - qlib.online operator - [exchange.py:219] - $close field data contains nan.
+[39048:MainThread](2026-07-08 10:21:18,577) WARNING - qlib.online operator - [exchange.py:219] - $close field data contains nan.
+backtest loop:   0%|          | 0/235 [00:00<?, ?it/s]backtest loop:   1%|▏         | 3/235 [00:00<00:09, 24.51it/s]backtest loop:   3%|▎         | 6/235 [00:00<00:08, 26.74it/s]backtest loop:   4%|▍         | 9/235 [00:00<00:08, 25.18it/s]backtest loop:   6%|▌         | 14/235 [00:00<00:08, 26.91it/s]backtest loop:   8%|▊         | 19/235 [00:00<00:07, 29.76it/s]backtest loop:  10%|█         | 24/235 [00:00<00:07, 29.78it/s]backtest loop:  12%|█▏        | 29/235 [00:01<00:07, 29.28it/s]backtest loop:  14%|█▍        | 34/235 [00:01<00:06, 32.02it/s]backtest loop:  16%|█▌        | 38/235 [00:01<00:05, 33.81it/s]backtest loop:  18%|█▊        | 42/235 [00:01<00:05, 32.97it/s]backtest loop:  20%|█▉        | 46/235 [00:01<00:06, 31.28it/s]backtest loop:  21%|██▏       | 50/235 [00:01<00:06, 30.09it/s]backtest loop:  23%|██▎       | 54/235 [00:01<00:06, 29.56it/s]backtest loop:  25%|██▌       | 59/235 [00:01<00:05, 31.22it/s]backtest loop:  27%|██▋       | 64/235 [00:02<00:04, 35.06it/s]backtest loop:  29%|██▉       | 68/235 [00:02<00:04, 35.75it/s]backtest loop:  31%|███       | 73/235 [00:02<00:04, 33.28it/s]backtest loop:  33%|███▎      | 78/235 [00:02<00:04, 31.67it/s]backtest loop:  35%|███▌      | 83/235 [00:02<00:04, 32.10it/s]backtest loop:  37%|███▋      | 88/235 [00:02<00:04, 30.98it/s]backtest loop:  40%|███▉      | 93/235 [00:03<00:04, 30.20it/s]backtest loop:  42%|████▏     | 98/235 [00:03<00:04, 29.73it/s]backtest loop:  44%|████▍     | 103/235 [00:03<00:04, 29.58it/s]backtest loop:  46%|████▌     | 108/235 [00:03<00:04, 29.48it/s]backtest loop:  48%|████▊     | 113/235 [00:03<00:04, 29.41it/s]backtest loop:  50%|█████     | 118/235 [00:03<00:03, 29.39it/s]backtest loop:  52%|█████▏    | 123/235 [00:04<00:03, 29.09it/s]backtest loop:  54%|█████▎    | 126/235 [00:04<00:03, 27.88it/s]backtest loop:  56%|█████▌    | 131/235 [00:04<00:03, 28.20it/s]backtest loop:  58%|█████▊    | 136/235 [00:04<00:03, 28.63it/s]backtest loop:  60%|██████    | 141/235 [00:04<00:03, 28.89it/s]backtest loop:  62%|██████▏   | 145/235 [00:04<00:02, 31.04it/s]backtest loop:  63%|██████▎   | 149/235 [00:04<00:02, 29.95it/s]backtest loop:  65%|██████▌   | 153/235 [00:05<00:02, 29.28it/s]backtest loop:  66%|██████▋   | 156/235 [00:05<00:02, 27.77it/s]backtest loop:  68%|██████▊   | 160/235 [00:05<00:02, 27.54it/s]backtest loop:  70%|███████   | 165/235 [00:05<00:02, 28.06it/s]backtest loop:  72%|███████▏  | 170/235 [00:05<00:02, 28.39it/s]backtest loop:  74%|███████▍  | 175/235 [00:05<00:01, 30.09it/s]backtest loop:  77%|███████▋  | 180/235 [00:05<00:01, 32.66it/s]backtest loop:  79%|███████▊  | 185/235 [00:06<00:01, 31.68it/s]backtest loop:  80%|████████  | 189/235 [00:06<00:01, 30.13it/s]backtest loop:  83%|████████▎ | 194/235 [00:06<00:01, 31.76it/s]backtest loop:  85%|████████▍ | 199/235 [00:06<00:01, 32.24it/s]backtest loop:  86%|████████▋ | 203/235 [00:06<00:01, 31.00it/s]backtest loop:  88%|████████▊ | 207/235 [00:06<00:00, 32.16it/s]backtest loop:  90%|████████▉ | 211/235 [00:06<00:00, 30.40it/s]backtest loop:  92%|█████████▏| 216/235 [00:07<00:00, 32.15it/s]backtest loop:  94%|█████████▍| 221/235 [00:07<00:00, 33.95it/s]backtest loop:  96%|█████████▌| 225/235 [00:07<00:00, 35.37it/s]backtest loop:  97%|█████████▋| 229/235 [00:07<00:00, 33.72it/s]backtest loop:  99%|█████████▉| 233/235 [00:07<00:00, 31.78it/s]backtest loop: 100%|██████████| 235/235 [00:07<00:00, 30.46it/s]
+  回测报告已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_101_pred5d\report_normal_df.csv
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_101_pred5d\cumulative_return.png
+  计算IC/ICIR...
+  已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_101_pred5d\ic_analysis.json
+  计算IC衰减曲线...
+  已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_101_pred5d\ic_decay.json
+  IC衰减图已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_101_pred5d\ic_decay.png
+  已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_101_pred5d\accuracy_analysis.json
+  计算因子重要性...
+  特征数: 158
+  已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_101_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\mlp_Alpha158_101_pred5d\factor_importance.png
+  [MLP(Alpha158_101)] 完成!
+  ── MLP(Alpha158_101) 关键指标 (pred_days=5) ──
+  IC均值: 0.0145  ICIR: 0.17  Rank_IC均值: 0.0246
+  年化收益: 266.05%  夏普: 4.71  最大回撤: -11.09%
+  Top10%准确率: 55.2%  Top30%准确率: 55.3%  全量准确率: 48.7%
+  IC衰减: 峰值在10日(IC=0.0146)  20日IC=-0.0043
+
+============================================================
+  [LSTM] 因子库=Alpha158  pred_days=5
+============================================================
+  [d_feat] LSTM on Alpha158: 无需维度切换
+  初始化数据集...
+[39048:MainThread](2026-07-08 10:27:15,465) INFO - qlib.timer - [log.py:127] - Time cost: 215.900s | Loading data Done
+[39048:MainThread](2026-07-08 10:27:16,234) INFO - qlib.timer - [log.py:127] - Time cost: 0.045s | FilterCol Done
+[39048:MainThread](2026-07-08 10:27:17,297) INFO - qlib.timer - [log.py:127] - Time cost: 1.061s | RobustZScoreNorm Done
+[39048:MainThread](2026-07-08 10:27:17,532) INFO - qlib.timer - [log.py:127] - Time cost: 0.233s | Fillna Done
+[39048:MainThread](2026-07-08 10:27:17,725) INFO - qlib.timer - [log.py:127] - Time cost: 0.067s | DropnaLabel Done
+[39048:MainThread](2026-07-08 10:27:18,203) INFO - qlib.timer - [log.py:127] - Time cost: 0.477s | CSRankNorm Done
+[39048:MainThread](2026-07-08 10:27:18,210) INFO - qlib.timer - [log.py:127] - Time cost: 2.743s | fit & process data Done
+[39048:MainThread](2026-07-08 10:27:18,211) INFO - qlib.timer - [log.py:127] - Time cost: 218.646s | Init data Done
+  [缓存] 训练已完成，跳过
+[39048:MainThread](2026-07-08 10:27:18,274) INFO - qlib.LSTM - [pytorch_lstm_ts.py:60] - LSTM pytorch version...
+[39048:MainThread](2026-07-08 10:27:18,275) INFO - qlib.LSTM - [pytorch_lstm_ts.py:78] - LSTM parameters setting:
+d_feat : 20
+hidden_size : 64
+num_layers : 2
+dropout : 0.0
+n_epochs : 200
+lr : 0.001
+metric : loss
+batch_size : 800
+early_stop : 10
+optimizer : adam
+loss_type : mse
+device : cuda:0
+n_jobs : 20
+use_GPU : True
+seed : None
+  [缓存] 模型已加载: D:\pythonsrc\qlib\todo\cache\lstm_Alpha158_pred5d\model.pkl
+  [缓存] 加载预测结果: D:\pythonsrc\qlib\todo\cache\lstm_Alpha158_pred5d\pred_label.csv
+  [缓存] 加载回测报告
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\lstm_Alpha158_pred5d\cumulative_return.png
+  [缓存] 加载IC分析: D:\pythonsrc\qlib\todo\cache\lstm_Alpha158_pred5d\ic_analysis.json
+  [缓存] 加载IC衰减分析: D:\pythonsrc\qlib\todo\cache\lstm_Alpha158_pred5d\ic_decay.json
+  [缓存] 加载准确率分析
+  [缓存] 加载因子重要性: D:\pythonsrc\qlib\todo\cache\lstm_Alpha158_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\lstm_Alpha158_pred5d\factor_importance.png
+  [LSTM(Alpha158)] 完成!
+  ── LSTM(Alpha158) 关键指标 (pred_days=5) ──
+  IC均值: -0.0123  ICIR: -0.10  Rank_IC均值: 0.0109
+  年化收益: 151.94%  夏普: 4.37  最大回撤: -10.74%
+  Top10%准确率: 55.3%  Top30%准确率: 55.3%  全量准确率: 50.7%
+  IC衰减: 峰值在1日(IC=-0.0051)  20日IC=-0.0409
+
+============================================================
+  [LSTM] 因子库=Alpha158_101  pred_days=5
+============================================================
+  [d_feat] LSTM on Alpha158_101: 无需维度切换
+  [processors] LSTM on Alpha158_101: 合并 extra_infer_processors ['RobustZScoreNorm']
+  初始化数据集...
+[39048:MainThread](2026-07-08 10:31:45,509) INFO - qlib.timer - [log.py:127] - Time cost: 265.554s | Loading data Done
+[39048:MainThread](2026-07-08 10:31:46,409) INFO - qlib.timer - [log.py:127] - Time cost: 0.037s | FilterCol Done
+[39048:MainThread](2026-07-08 10:31:47,396) INFO - qlib.timer - [log.py:127] - Time cost: 0.985s | RobustZScoreNorm Done
+[39048:MainThread](2026-07-08 10:31:47,621) INFO - qlib.timer - [log.py:127] - Time cost: 0.225s | Fillna Done
+[39048:MainThread](2026-07-08 10:31:47,826) INFO - qlib.timer - [log.py:127] - Time cost: 0.063s | DropnaLabel Done
+[39048:MainThread](2026-07-08 10:31:48,301) INFO - qlib.timer - [log.py:127] - Time cost: 0.474s | CSRankNorm Done
+[39048:MainThread](2026-07-08 10:31:48,308) INFO - qlib.timer - [log.py:127] - Time cost: 2.798s | fit & process data Done
+[39048:MainThread](2026-07-08 10:31:48,309) INFO - qlib.timer - [log.py:127] - Time cost: 268.354s | Init data Done
+  [缓存] 训练已完成，跳过
+[39048:MainThread](2026-07-08 10:31:48,356) INFO - qlib.LSTM - [pytorch_lstm_ts.py:60] - LSTM pytorch version...
+[39048:MainThread](2026-07-08 10:31:48,357) INFO - qlib.LSTM - [pytorch_lstm_ts.py:78] - LSTM parameters setting:
+d_feat : 20
+hidden_size : 64
+num_layers : 2
+dropout : 0.0
+n_epochs : 200
+lr : 0.001
+metric : loss
+batch_size : 800
+early_stop : 10
+optimizer : adam
+loss_type : mse
+device : cuda:0
+n_jobs : 20
+use_GPU : True
+seed : None
+  [缓存] 模型已加载: D:\pythonsrc\qlib\todo\cache\lstm_Alpha158_101_pred5d\model.pkl
+  [缓存] 加载预测结果: D:\pythonsrc\qlib\todo\cache\lstm_Alpha158_101_pred5d\pred_label.csv
+  [缓存] 加载回测报告
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\lstm_Alpha158_101_pred5d\cumulative_return.png
+  [缓存] 加载IC分析: D:\pythonsrc\qlib\todo\cache\lstm_Alpha158_101_pred5d\ic_analysis.json
+  [缓存] 加载IC衰减分析: D:\pythonsrc\qlib\todo\cache\lstm_Alpha158_101_pred5d\ic_decay.json
+  [缓存] 加载准确率分析
+  [缓存] 加载因子重要性: D:\pythonsrc\qlib\todo\cache\lstm_Alpha158_101_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\lstm_Alpha158_101_pred5d\factor_importance.png
+  [LSTM(Alpha158_101)] 完成!
+  ── LSTM(Alpha158_101) 关键指标 (pred_days=5) ──
+  IC均值: -0.0190  ICIR: -0.15  Rank_IC均值: 0.0105
+  年化收益: 150.28%  夏普: 4.26  最大回撤: -12.10%
+  Top10%准确率: 53.9%  Top30%准确率: 55.3%  全量准确率: 49.2%
+  IC衰减: 峰值在1日(IC=-0.0079)  20日IC=-0.0554
+
+============================================================
+  [ALSTM] 因子库=Alpha158  pred_days=5
+============================================================
+  [d_feat] ALSTM on Alpha158: 无需维度切换
+  初始化数据集...
+[39048:MainThread](2026-07-08 10:35:30,571) INFO - qlib.timer - [log.py:127] - Time cost: 220.553s | Loading data Done
+[39048:MainThread](2026-07-08 10:35:31,221) INFO - qlib.timer - [log.py:127] - Time cost: 0.034s | FilterCol Done
+[39048:MainThread](2026-07-08 10:35:32,257) INFO - qlib.timer - [log.py:127] - Time cost: 1.034s | RobustZScoreNorm Done
+[39048:MainThread](2026-07-08 10:35:32,488) INFO - qlib.timer - [log.py:127] - Time cost: 0.230s | Fillna Done
+[39048:MainThread](2026-07-08 10:35:32,672) INFO - qlib.timer - [log.py:127] - Time cost: 0.055s | DropnaLabel Done
+[39048:MainThread](2026-07-08 10:35:33,158) INFO - qlib.timer - [log.py:127] - Time cost: 0.485s | CSRankNorm Done
+[39048:MainThread](2026-07-08 10:35:33,164) INFO - qlib.timer - [log.py:127] - Time cost: 2.592s | fit & process data Done
+[39048:MainThread](2026-07-08 10:35:33,165) INFO - qlib.timer - [log.py:127] - Time cost: 223.148s | Init data Done
+  [缓存] 训练已完成，跳过
+[39048:MainThread](2026-07-08 10:35:33,226) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:63] - ALSTM pytorch version...
+[39048:MainThread](2026-07-08 10:35:33,227) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:81] - ALSTM parameters setting:
+d_feat : 20
+hidden_size : 64
+num_layers : 2
+dropout : 0.0
+n_epochs : 200
+lr : 0.001
+metric : loss
+batch_size : 800
+early_stop : 10
+optimizer : adam
+loss_type : mse
+device : cuda:0
+n_jobs : 20
+use_GPU : True
+seed : None
+[39048:MainThread](2026-07-08 10:35:33,231) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:126] - model:
+ALSTMModel(
+  (net): Sequential(
+    (fc_in): Linear(in_features=20, out_features=64, bias=True)
+    (act): Tanh()
+  )
+  (rnn): GRU(64, 64, num_layers=2, batch_first=True)
+  (fc_out): Linear(in_features=128, out_features=1, bias=True)
+  (att_net): Sequential(
+    (att_fc_in): Linear(in_features=64, out_features=32, bias=True)
+    (att_dropout): Dropout(p=0.0, inplace=False)
+    (att_act): Tanh()
+    (att_fc_out): Linear(in_features=32, out_features=1, bias=False)
+    (att_softmax): Softmax(dim=1)
+  )
+)
+[39048:MainThread](2026-07-08 10:35:33,233) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:127] - model size: 0.0510 MB
+  [缓存] 模型已加载: D:\pythonsrc\qlib\todo\cache\alstm_Alpha158_pred5d\model.pkl
+  [缓存] 加载预测结果: D:\pythonsrc\qlib\todo\cache\alstm_Alpha158_pred5d\pred_label.csv
+  [缓存] 加载回测报告
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\alstm_Alpha158_pred5d\cumulative_return.png
+  [缓存] 加载IC分析: D:\pythonsrc\qlib\todo\cache\alstm_Alpha158_pred5d\ic_analysis.json
+  [缓存] 加载IC衰减分析: D:\pythonsrc\qlib\todo\cache\alstm_Alpha158_pred5d\ic_decay.json
+  [缓存] 加载准确率分析
+  [缓存] 加载因子重要性: D:\pythonsrc\qlib\todo\cache\alstm_Alpha158_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\alstm_Alpha158_pred5d\factor_importance.png
+  [ALSTM(Alpha158)] 完成!
+  ── ALSTM(Alpha158) 关键指标 (pred_days=5) ──
+  IC均值: -0.0174  ICIR: -0.16  Rank_IC均值: 0.0085
+  年化收益: 154.43%  夏普: 3.97  最大回撤: -14.27%
+  Top10%准确率: 54.8%  Top30%准确率: 54.2%  全量准确率: 48.1%
+  IC衰减: 峰值在1日(IC=-0.0077)  20日IC=-0.0531
+
+============================================================
+  [ALSTM] 因子库=Alpha158_101  pred_days=5
+============================================================
+  [d_feat] ALSTM on Alpha158_101: 无需维度切换
+  [processors] ALSTM on Alpha158_101: 合并 extra_infer_processors ['RobustZScoreNorm']
+  初始化数据集...
+[39048:MainThread](2026-07-08 10:40:01,318) INFO - qlib.timer - [log.py:127] - Time cost: 266.432s | Loading data Done
+[39048:MainThread](2026-07-08 10:40:02,435) INFO - qlib.timer - [log.py:127] - Time cost: 0.035s | FilterCol Done
+[39048:MainThread](2026-07-08 10:40:03,468) INFO - qlib.timer - [log.py:127] - Time cost: 1.031s | RobustZScoreNorm Done
+[39048:MainThread](2026-07-08 10:40:03,694) INFO - qlib.timer - [log.py:127] - Time cost: 0.224s | Fillna Done
+[39048:MainThread](2026-07-08 10:40:03,903) INFO - qlib.timer - [log.py:127] - Time cost: 0.066s | DropnaLabel Done
+[39048:MainThread](2026-07-08 10:40:04,382) INFO - qlib.timer - [log.py:127] - Time cost: 0.478s | CSRankNorm Done
+[39048:MainThread](2026-07-08 10:40:04,389) INFO - qlib.timer - [log.py:127] - Time cost: 3.070s | fit & process data Done
+[39048:MainThread](2026-07-08 10:40:04,390) INFO - qlib.timer - [log.py:127] - Time cost: 269.505s | Init data Done
+  [缓存] 训练已完成，跳过
+[39048:MainThread](2026-07-08 10:40:04,440) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:63] - ALSTM pytorch version...
+[39048:MainThread](2026-07-08 10:40:04,441) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:81] - ALSTM parameters setting:
+d_feat : 20
+hidden_size : 64
+num_layers : 2
+dropout : 0.0
+n_epochs : 200
+lr : 0.001
+metric : loss
+batch_size : 800
+early_stop : 10
+optimizer : adam
+loss_type : mse
+device : cuda:0
+n_jobs : 20
+use_GPU : True
+seed : None
+[39048:MainThread](2026-07-08 10:40:04,445) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:126] - model:
+ALSTMModel(
+  (net): Sequential(
+    (fc_in): Linear(in_features=20, out_features=64, bias=True)
+    (act): Tanh()
+  )
+  (rnn): GRU(64, 64, num_layers=2, batch_first=True)
+  (fc_out): Linear(in_features=128, out_features=1, bias=True)
+  (att_net): Sequential(
+    (att_fc_in): Linear(in_features=64, out_features=32, bias=True)
+    (att_dropout): Dropout(p=0.0, inplace=False)
+    (att_act): Tanh()
+    (att_fc_out): Linear(in_features=32, out_features=1, bias=False)
+    (att_softmax): Softmax(dim=1)
+  )
+)
+[39048:MainThread](2026-07-08 10:40:04,446) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:127] - model size: 0.0510 MB
+  [缓存] 模型已加载: D:\pythonsrc\qlib\todo\cache\alstm_Alpha158_101_pred5d\model.pkl
+  [缓存] 加载预测结果: D:\pythonsrc\qlib\todo\cache\alstm_Alpha158_101_pred5d\pred_label.csv
+  [缓存] 加载回测报告
+  累计收益图已保存: D:\pythonsrc\qlib\todo\cache\alstm_Alpha158_101_pred5d\cumulative_return.png
+  [缓存] 加载IC分析: D:\pythonsrc\qlib\todo\cache\alstm_Alpha158_101_pred5d\ic_analysis.json
+  [缓存] 加载IC衰减分析: D:\pythonsrc\qlib\todo\cache\alstm_Alpha158_101_pred5d\ic_decay.json
+  [缓存] 加载准确率分析
+  [缓存] 加载因子重要性: D:\pythonsrc\qlib\todo\cache\alstm_Alpha158_101_pred5d\factor_importance.csv
+  因子重要性图已保存: D:\pythonsrc\qlib\todo\cache\alstm_Alpha158_101_pred5d\factor_importance.png
+  [ALSTM(Alpha158_101)] 完成!
+  ── ALSTM(Alpha158_101) 关键指标 (pred_days=5) ──
+  IC均值: -0.0153  ICIR: -0.14  Rank_IC均值: 0.0048
+  年化收益: 186.78%  夏普: 4.13  最大回撤: -13.66%
+  Top10%准确率: 54.9%  Top30%准确率: 54.5%  全量准确率: 49.1%
+  IC衰减: 峰值在1日(IC=-0.0046)  20日IC=-0.0499
+
+各组合累计收益对比图已保存: D:\pythonsrc\qlib\todo\cache\comparison\all_models_cumulative_return.png
+
+
+======================================================================
+  多模型 × 多因子库对比分析报告
+======================================================================
+
+             模型          因子库  pred_days      IC均值    ICIR  Rank_IC均值  Rank_ICIR   IC胜率  Top10%准确率(%)  Top30%准确率(%)  Top50%准确率(%)  全部准确率(%)   年化收益   夏普比率    最大回撤   超额收益    总收益
+      LightGBM     Alpha158          5  0.015653  0.1484   0.034569     0.3349 0.5191         57.69         54.79         52.37     47.76 2.2502 4.5392 -0.1352 1.9739 2.0018
+      LightGBM Alpha158_101          5  0.022758  0.2311   0.045133     0.4633 0.5872         56.85         55.39         52.44     48.05 2.2091 4.4823 -0.1606 1.9328 1.9664
+       XGBoost     Alpha158          5  0.023677  0.2406   0.035452     0.3888 0.5915         56.38         54.53         51.95     47.54 2.0618 4.0930 -0.1469 1.7855 1.8391
+       XGBoost Alpha158_101          5  0.028644  0.2925   0.042720     0.4669 0.5787         56.76         55.76         52.97     48.32 2.7528 4.6936 -0.1442 2.4765 2.4325
+      CatBoost     Alpha158          5  0.025157  0.2408   0.036963     0.3727 0.6000         56.68         53.81         50.49     46.90 2.2636 4.6207 -0.1404 1.9873 2.0133
+      CatBoost Alpha158_101          5  0.022642  0.2219   0.041735     0.4289 0.5957         57.02         54.12         50.86     47.15 2.2148 4.4979 -0.1380 1.9385 1.9713
+        Linear     Alpha158          5 -0.012509 -0.0888   0.021262     0.1385 0.4298         54.80         55.20         52.29     48.03 1.5095 4.5074 -0.1173 1.2332 1.3585
+        Linear Alpha158_101          5 -0.014937 -0.1091   0.020121     0.1343 0.4213         54.79         55.44         52.97     48.48 1.4385 4.2750 -0.1101 1.1622 1.2962
+DoubleEnsemble     Alpha158          5  0.028262  0.3011   0.039011     0.4221 0.5830         57.31         55.81         54.18     49.56 2.7151 4.9420 -0.1412 2.4388 2.4003
+DoubleEnsemble Alpha158_101          5  0.024440  0.2564   0.041782     0.4447 0.5745         57.06         56.31         54.56     49.79 2.4144 4.7163 -0.1311 2.1381 2.1429
+           MLP     Alpha158          5 -0.008321 -0.0886   0.003318     0.0323 0.4298         54.51         55.16         52.99     48.11 1.8442 4.3384 -0.1123 1.5679 1.6506
+           MLP Alpha158_101          5  0.014480  0.1669   0.024609     0.2756 0.5532         55.19         55.26         53.75     48.70 2.6605 4.7080 -0.1109 2.3842 2.3537
+          LSTM     Alpha158          5 -0.012294 -0.1046   0.010904     0.0879 0.4511         55.26         55.33         55.12     50.65 1.5194 4.3728 -0.1074 1.2431 1.3671
+          LSTM Alpha158_101          5 -0.019009 -0.1494   0.010534     0.0795 0.4000         53.89         55.28         53.67     49.20 1.5028 4.2649 -0.1210 1.2265 1.3526
+         ALSTM     Alpha158          5 -0.017384 -0.1570   0.008527     0.0721 0.4043         54.77         54.19         52.76     48.08 1.5443 3.9704 -0.1427 1.2680 1.3889
+         ALSTM Alpha158_101          5 -0.015349 -0.1399   0.004767     0.0418 0.3872         54.92         54.48         54.17     49.11 1.8678 4.1267 -0.1366 1.5915 1.6711
+
+对比报告已保存: D:\pythonsrc\qlib\todo\cache\comparison\model_comparison.csv
+
+  ── 综合评价 ──
+  最佳预测能力(ICIR):       DoubleEnsemble (Alpha158)
+  最佳风险调整收益(Sharpe):  DoubleEnsemble (Alpha158)
+  最佳高分准确率(Top10%):    LightGBM (Alpha158)
+  因子共识分析已保存: D:\pythonsrc\qlib\todo\cache\comparison\factor_consensus.csv
+  各模型Top10因子已保存: D:\pythonsrc\qlib\todo\cache\comparison\factor_top10_by_model.csv
+  共识因子图已保存: D:\pythonsrc\qlib\todo\cache\comparison\factor_consensus_top20.png
+  因子重要性热力图已保存: D:\pythonsrc\qlib\todo\cache\comparison\factor_importance_heatmap.png
+  组合因子相关性图已保存: D:\pythonsrc\qlib\todo\cache\comparison\factor_model_correlation.png
+  跨模型因子综合分析完成!
+
+
+======================================================================
+  生成可视化对比图表
+======================================================================
+  综合面板图已保存: D:\pythonsrc\qlib\todo\cache\comparison\model_comparison_panel.png
+  预测指标图已保存: D:\pythonsrc\qlib\todo\cache\comparison\model_prediction_metrics.png
+  可视化完成!
+
+全部完成! 共运行 16 个组合, 16 成功
+[39048:MainThread](2026-07-08 10:40:15,147) INFO - qlib.timer - [log.py:127] - Time cost: 0.000s | waiting `async_log` Done

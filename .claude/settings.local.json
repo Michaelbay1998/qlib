@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(python workflow_by_code.py)",
+      "Bash(python:*)",
+      "Bash(ls:*)",
+      "Bash(grep -E \"\\\\\\\\[.*\\\\\\\\] \\(开始|Done|完成|关键指标|模型比较|可视化|compare|visualiz\\)\" /tmp/claude/D--pythonsrc-qlib/1a94906e-dd41-4db4-8ce8-049b1552b56c/tasks/bqpclkog1.output)",
+      "Bash(cp \"D:/pythonsrc/qlib/todo/model_configs.yaml\" \"D:/pythonsrc/qlib/todo/model_configs.yaml.bak\")",
+      "Bash(cp \"D:/pythonsrc/qlib/todo/model_configs_tmp.yaml\" \"D:/pythonsrc/qlib/todo/model_configs.yaml\")",
+      "Bash(python todo/multi_model_benchmark.py)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(rm -rf \"D:/pythonsrc/qlib/todo/cache/tcts\")",
+      "Bash(kill 1077)",
+      "Bash(rm -rf \"D:/pythonsrc/qlib/todo/cache/adarnn\")",
+      "Bash(rm -rf \"D:/pythonsrc/qlib/todo/cache/adarnn\" \"D:/pythonsrc/qlib/todo/cache/tcts\")",
+      "Bash(tasklist)",
+      "Bash(findstr python *)",
+      "Bash(python3 *)",
+      "Bash(cp -r D:/pythonsrc/skills-master/tushare 'C:\\\\Users\\\\user/.claude/skills/tushare')",
+      "Bash(cp -r D:/pythonsrc/skills-master/tushare-data 'C:\\\\Users\\\\user/.claude/skills/tushare-data')",
+      "Bash(pip list *)",
+      "Bash(ruff check *)",
+      "Bash(PYTHONIOENCODING=utf-8 python -X utf8 handledata/_explore_db.py)",
+      "Bash(PYTHONIOENCODING=utf-8 python handledata/_explore_db.py)",
+      "Bash(PYTHONIOENCODING=utf-8 python handledata/scale_fund_holdings.py)",
+      "Bash(PYTHONIOENCODING=utf-8 python -c ' *)",
+      "Bash(ls -d *_pred*)",
+      "Bash(rm -rf lightgbm_pred10d lightgbm_pred5d xgboost_pred10d xgboost_pred5d catboost_pred10d catboost_pred5d linear_pred5d lstm_pred5d gru_pred5d alstm_pred5d sfm_pred5d mlp_pred5d mlp_pred10d)"
+    ]
+  }
+}

@@ -1,0 +1,1075 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c3a995e7-aace-40ea-86e6-477554dbbc7a" name="更改" comment="update">
+      <change afterPath="$PROJECT_DIR$/.claude/settings.local.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qlib-assistant/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qlib-assistant/skill.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qlib-assistant/skill.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qlib-assistant/skill.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qlib-assistant/skill_manifest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qlib-helper/SKILL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qlib-helper/manifest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qlib-helper/references/dependencies/dependency_graph.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qlib-helper/references/dependencies/dependency_graph.mmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qlib-helper/references/dependencies/statistics.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qlib-helper/references/documentation/documentation_index.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qlib-helper/references/documentation/overview/qlib_full_skill.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/qlib.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Alpha101因子说明.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CLAUDE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backtest_logs.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/catboost_info/catboost_training.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/catboost_info/learn/events.out.tfevents" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/catboost_info/learn_error.tsv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/catboost_info/test/events.out.tfevents" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/catboost_info/test_error.tsv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/catboost_info/time_left.tsv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/choose_chart_display.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/convert_to_skill.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/0_Ranking_percentage.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/0_cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/1_Ranking_percentage.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/1_cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/2_Ranking_percentage.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/2_cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/3_cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/Ranking_percentage.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/alpha158_feature_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/alpha158_report_20260116_125219.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/backtest_logs.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/backtest_matplotlib_2025-10-01_2026-01-01.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/f_col.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/feature_importance_analysis.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/ic_analysis_matplotlib_2025-10-01_2026-01-01.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/ic_decay_analysis.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/model_performance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/model_performance_matplotlib_2025-10-01_2026-01-01.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/model_performence0.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/model_performence1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/model_performence2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/model_performence3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/model_performence4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/model_performence5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/report_analysis.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/risk_analysis.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/risk_analysis0.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/risk_analysis1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/risk_analysis2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/risk_analysis3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/risk_analysis4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/risk_analysis_matplotlib_2025-10-01_2026-01-01.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/score_ic_analysis.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/smci_analysis_report.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/strategy_turnover_alpha_analysis_2025-10-01_2026-01-01.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dat/海光信息_analysis_report.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/extract_trades.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/extract_trades1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/extract_trades2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/extract_trades3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/feature_category_analysis.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/global_variable.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/handledata.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/handledata/copytable.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/handledata/scale_fund_holdings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ht_qlibtest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ht_qlibtest1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/cache/lightgbm_Alpha158_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/cache/lightgbm_Alpha158_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/cache/lightgbm_Alpha158_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/cache/lightgbm_Alpha158_pred5d/fund_positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/cache/lightgbm_Alpha158_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/cache/xgboost_Alpha158_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/cache/xgboost_Alpha158_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/cache/xgboost_Alpha158_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/cache/xgboost_Alpha158_pred5d/fund_positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/cache/xgboost_Alpha158_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/config/config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/output/comparison/all_results.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/src/analyzer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/src/config_loader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/src/db_reader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/src/factor_engine.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/src/fund_backtest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/src/fund_mapper.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/src/model_runner.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/src/pipeline.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/src/sqlite_export.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_work/基金组合收益差距分析.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mytest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mytest1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mytest2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mytest_disp.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mytest_feature.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mytest_feature_new.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mytest_feature_new_1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plotqlib.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qlib_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qlib_test.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qlib_topk.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qlib_topk1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qlib_tushare.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qlib_wxtest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qlib因子.docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/readme.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run_charts.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/show_charts.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/show_charts_terminal.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/simple_task.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/skills/qlib-assistant/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/skills/qlib-assistant/skill.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/skills/qlib-assistant/skill.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/skills/qlib-assistant/skill.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/skills/qlib-assistant/skill_manifest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/smci_report.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_101_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_101_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_101_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_101_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_101_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_101_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_101_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_101_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_101_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_101_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_101_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_101_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_101_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_101_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/comparison/all_models_cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/comparison/all_results.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/comparison/factor_consensus_top20.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/comparison/factor_importance_heatmap.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/comparison/factor_model_correlation.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/comparison/model_comparison_panel.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/comparison/model_prediction_metrics.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_101_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_101_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_101_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_101_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_101_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_101_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_101_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/hist/stock2concept.npy" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/hist/stock_index.npy" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_101_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_101_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_101_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_101_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_101_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_101_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_101_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_pred5d/.train_done" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_101_pred5d/.train_done" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_101_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_101_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_101_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_101_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_101_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_101_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_101_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_pred5d/.train_done" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/linear_Alpha158_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_101_pred5d/.train_done" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_101_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_101_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_101_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_101_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_101_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_101_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_101_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_pred5d/.train_done" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/lstm_Alpha158_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_101_pred5d/.train_done" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_101_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_101_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_101_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_101_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_101_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_101_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_101_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_pred5d/.train_done" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/mlp_Alpha158_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/run_fix.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/run_full.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_101_pred5d/.train_done" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_101_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_101_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_101_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_101_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_101_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_101_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_101_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_pred5d/.train_done" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_pred5d/accuracy_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_pred5d/cumulative_return.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_pred5d/factor_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_pred5d/ic_analysis.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_pred5d/ic_decay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_pred5d/ic_decay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/cache/xgboost_Alpha158_pred5d/positions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/docs/Alpha101因子说明.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/docs/Alpha158因子计算处理链路.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/docs/Alpha158因子说明.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/docs/Alpha360因子说明.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/docs/FIXED_REPORT.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/docs/联合因子库使用指南.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/model_config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/my_alpha.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/my_alpha101.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/my_alpha158_101.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/src/analyzer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/src/config_loader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/src/factor_engine.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/src/handlers/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/src/handlers/my_alpha.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/src/handlers/my_alpha101.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/src/handlers/my_alpha158_101.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/src/hist_prep.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/src/model_runner.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/src/pipeline.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/src/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo/模型综合分析报告.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tools/qlib_full_skill.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tools/qlib_full_skill.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tools/qlib_workflow_skill.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tools/qlib_workflow_skill.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tools/qlib_workflow_skill_README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tools/qlib_workflow_skill_template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/update_daily.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/verify_fix.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/verify_fix_en.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/examples/benchmarks/LightGBM/workflow_config_lightgbm_Alpha158.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/examples/benchmarks/LightGBM/workflow_config_lightgbm_Alpha158.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/examples/workflow_by_code.py" beforeDir="false" afterPath="$PROJECT_DIR$/examples/workflow_by_code.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/backtest/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/backtest/account.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/backtest/backtest.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/backtest/decision.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/backtest/exchange.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/backtest/executor.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/backtest/high_performance_ds.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/backtest/position.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/backtest/profit_attribution.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/backtest/report.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/backtest/signal.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/backtest/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/cli/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/.claude/skills/qlib-helper/references/dependencies/dependency_graph.dot" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/cli/data.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/cli/run.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/config.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/constant.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/my_work/cache/lightgbm_Alpha158_pred5d/.train_done" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/data/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/my_work/cache/xgboost_Alpha158_pred5d/.train_done" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/data/data.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/data/dataset.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/data/handler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/data/highfreq_handler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/data/highfreq_processor.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/data/highfreq_provider.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/data/loader.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/data/processor.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/data/utils/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_101_pred5d/.train_done" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/data/utils/sepdf.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/eva/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/todo/cache/alstm_Alpha158_pred5d/.train_done" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/eva/alpha.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/evaluate.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/evaluate_portfolio.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/meta/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/meta/data_selection/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/meta/data_selection/dataset.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/meta/data_selection/model.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/meta/data_selection/net.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/meta/data_selection/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/catboost_model.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/double_ensemble.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/gbdt.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/highfreq_gdbt_model.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/linear.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_adarnn.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_add.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_alstm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_alstm_ts.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_gats.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_gats_ts.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_general_nn.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_gru.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_gru_ts.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_hist.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_igmtf.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_krnn.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_localformer.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_localformer_ts.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_lstm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_lstm_ts.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_nn.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_sandwich.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_sfm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_tabnet.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_tcn.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_tcn_ts.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_tcts.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_tra.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_transformer.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_transformer_ts.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/pytorch_utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/tcn.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/model/xgboost.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/online/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/online/manager.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/online/online_model.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/online/operator.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/online/user.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/online/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/ops/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_101_pred5d/.train_done" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/ops/high_freq.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/analysis_model/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/analysis_model/analysis_model_performance.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/analysis_position/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/analysis_position/cumulative_return.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/analysis_position/parse_position.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/analysis_position/rank_label.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/analysis_position/report.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/analysis_position/risk_analysis.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/analysis_position/score_ic.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/data/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/data/ana.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/data/base.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/graph.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/report/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/rolling/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/rolling/__main__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/rolling/base.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/rolling/ddgda.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/strategy/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/strategy/cost_control.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/strategy/optimizer/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/strategy/optimizer/base.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/strategy/optimizer/enhanced_indexing.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/strategy/optimizer/optimizer.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/strategy/order_generator.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/strategy/rule_strategy.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/strategy/signal_strategy.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/torch.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/tuner/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/tuner/config.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/tuner/launcher.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/tuner/pipeline.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/tuner/space.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/tuner/tuner.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/workflow/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/contrib/workflow/record_temp.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/_libs/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/_libs/expanding.pyx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/_libs/rolling.pyx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/base.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/cache.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/client.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/data.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/dataset/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/dataset/handler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/dataset/loader.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/dataset/processor.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/dataset/storage.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/dataset/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/dataset/weight.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/filter.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/inst_processor.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/ops.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/pit.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/storage/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/storage/file_storage.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/data/storage/storage.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/log.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/base.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/ens/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/todo/cache/catboost_Alpha158_pred5d/.train_done" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/ens/ensemble.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/ens/group.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/interpret/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_101_pred5d/.train_done" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/interpret/base.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/meta/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/meta/dataset.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/meta/model.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/meta/task.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/riskmodel/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/riskmodel/base.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/riskmodel/poet.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/riskmodel/shrink.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/riskmodel/structured.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/trainer.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/model/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/aux_info.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/contrib/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/todo/cache/double_ensemble_Alpha158_pred5d/.train_done" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/contrib/backtest.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/contrib/naive_config_parser.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/contrib/train_onpolicy.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/contrib/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/data/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/data/base.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/data/integration.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/data/native.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/data/pickle_styled.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/interpreter.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/order_execution/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/order_execution/interpreter.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/order_execution/network.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/order_execution/policy.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/order_execution/reward.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/order_execution/simulator_qlib.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/order_execution/simulator_simple.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/order_execution/state.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/order_execution/strategy.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/order_execution/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/reward.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/seed.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/simulator.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/strategy/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/strategy/single_order.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/trainer/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/trainer/api.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/trainer/callbacks.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/trainer/trainer.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/trainer/vessel.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/utils/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/utils/data_queue.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/utils/env_wrapper.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/utils/finite_env.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/rl/utils/log.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/strategy/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/strategy/base.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/tests/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/tests/config.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/tests/data.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/typehint.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/utils/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/utils/data.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/utils/exceptions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/utils/file.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/utils/index_data.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/utils/mod.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/utils/objm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/utils/paral.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/utils/resam.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/utils/serial.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/utils/time.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/exp.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/expm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/online/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/todo/cache/lightgbm_Alpha158_101_pred5d/.train_done" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/online/manager.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/online/strategy.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/online/update.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/online/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/record_temp.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/recorder.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/task/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/task/collect.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/task/gen.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/task/manage.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/task/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qlib/workflow/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/rl/test_finite_env.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/rl/test_finite_env.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/rl/test_logger.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/rl/test_logger.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/rl/test_trainer.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/rl/test_trainer.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Merge.Settings">
+    <option name="BRANCH" value="qlib/HEAD" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="UPDATE_TYPE" value="REBASE" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Michaelbay1998&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:Michaelbay1998/qlib.git&quot;,
+    &quot;accountId&quot;: &quot;3c39cc2b-a36c-49ef-a223-d278fe30c67e&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/.venv/Lib/site-packages/_virtualenv.py" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="35N0XTXhYS99j9ROcw3rZqRBGdR" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
+    "Python.copytable.executor": "Run",
+    "Python.handledata.executor": "Run",
+    "Python.ht_qlibtest.executor": "Run",
+    "Python.ht_qlibtest1.executor": "Debug",
+    "Python.main (1).executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.multi_model_benchmark.executor": "Run",
+    "Python.mytest.executor": "Run",
+    "Python.mytest1.executor": "Run",
+    "Python.mytest2.executor": "Run",
+    "Python.mytest_disp.executor": "Run",
+    "Python.mytest_disp_matplotlib_optimized.executor": "Run",
+    "Python.mytest_disp_working.executor": "Run",
+    "Python.mytest_feature.executor": "Run",
+    "Python.qlib_workflow_complete_fix.executor": "Run",
+    "Python.qlib_workflow_final_visual.executor": "Run",
+    "Python.qlib_wxtest.executor": "Run",
+    "Python.scale_fund_holdings.executor": "Run",
+    "Python.update_daily.executor": "Run",
+    "Python.workflow_by_code (1).executor": "Run",
+    "Python.workflow_by_code.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "D:/pythonsrc/WorldQuant_alpha101_code-master",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
+  }
+}]]></component>
+  <component name="RunManager" selected="Python.multi_model_benchmark">
+    <configuration name="copytable" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/handledata" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/handledata/copytable.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="handledata" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/handledata.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="ht_qlibtest" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="qlib" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/ht_qlibtest.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="ht_qlibtest1" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="qlib" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/ht_qlibtest1.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/my_work" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/my_work/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/handledata" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/handledata/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="multi_model_benchmark" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="qlib" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/todo" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/todo/multi_model_benchmark.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="mytest" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="qlib" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/mytest.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="mytest2" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="qlib" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/mytest2.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="mytest_disp" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="qlib" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/mytest_disp.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="mytest_feature" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="qlib" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/mytest_feature.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="qlib_workflow_complete_fix" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="qlib" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/todo" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/todo/qlib_workflow_complete_fix.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="qlib_workflow_final_visual" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="qlib" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/todo" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/todo/qlib_workflow_final_visual.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="qlib_wxtest" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="qlib" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/qlib_wxtest.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="scale_fund_holdings" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/handledata" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/handledata/scale_fund_holdings.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="update_daily" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/update_daily.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="workflow_by_code (1)" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="qlib" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/todo" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/todo/workflow_by_code.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="workflow_by_code" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="qlib" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="qlib" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/examples" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/examples/workflow_by_code.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main (1)" />
+        <item itemvalue="Python.update_daily" />
+        <item itemvalue="Python.main" />
+        <item itemvalue="Python.handledata" />
+        <item itemvalue="Python.mytest2" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-5b207ade9991-746f403e7f0c-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-241.17890.14" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="update" />
+    <option name="LAST_COMMIT_MESSAGE" value="update" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/mytest.py</url>
+          <line>118</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

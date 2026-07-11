@@ -1,0 +1,74 @@
+{
+  "name": "qlib-assistant",
+  "version": "1.0.0",
+  "description": "A skill to help with Qlib quantitative investment platform operations",
+  "author": "Claude Code",
+  "license": "MIT",
+  "type": "skill",
+  "hooks": [
+    {
+      "type": "message-processing",
+      "event": "user-message",
+      "script": "./skill.py"
+    }
+  ],
+  "commands": [
+    {
+      "name": "qlib-init",
+      "description": "Initialize the Qlib environment",
+      "usage": "/qlib-init --provider-uri ~/.qlib/qlib_data/cn_data --region cn",
+      "args": [
+        {
+          "name": "provider-uri",
+          "type": "string",
+          "required": true,
+          "description": "The URI to the Qlib data provider"
+        },
+        {
+          "name": "region",
+          "type": "string",
+          "required": true,
+          "description": "Region for the Qlib environment"
+        }
+      ]
+    },
+    {
+      "name": "qlib-get-data",
+      "description": "Get financial data from Qlib",
+      "usage": "/qlib-get-data --market csi300 --start-date 2020-01-01 --end-date 2021-01-01",
+      "args": [
+        {
+          "name": "market",
+          "type": "string",
+          "required": true,
+          "description": "Market identifier (e.g., csi300, csi500)"
+        },
+        {
+          "name": "start-date",
+          "type": "string",
+          "required": true,
+          "description": "Start date in YYYY-MM-DD format"
+        },
+        {
+          "name": "end-date",
+          "type": "string",
+          "required": true,
+          "description": "End date in YYYY-MM-DD format"
+        }
+      ]
+    },
+    {
+      "name": "qlib-start-exp",
+      "description": "Start a Qlib experiment",
+      "usage": "/qlib-start-exp --name my_experiment",
+      "args": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": true,
+          "description": "Name for the experiment"
+        }
+      ]
+    }
+  ]
+}

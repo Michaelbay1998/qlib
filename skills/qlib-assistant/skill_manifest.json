@@ -1,0 +1,67 @@
+{
+  "name": "qlib-assistant",
+  "version": "1.0.0",
+  "description": "A skill to help with Qlib quantitative investment platform operations",
+  "commands": [
+    {
+      "name": "qlib-init",
+      "description": "Initialize the Qlib environment",
+      "handler": "skill.py",
+      "function": "init_qlib",
+      "args": [
+        {
+          "name": "provider_uri",
+          "type": "string",
+          "required": true,
+          "description": "The URI to the Qlib data provider"
+        },
+        {
+          "name": "region",
+          "type": "string",
+          "required": true,
+          "description": "Region for the Qlib environment"
+        }
+      ]
+    },
+    {
+      "name": "qlib-get-data",
+      "description": "Get financial data from Qlib",
+      "handler": "skill.py",
+      "function": "get_data",
+      "args": [
+        {
+          "name": "market",
+          "type": "string",
+          "required": true,
+          "description": "Market identifier (e.g., csi300, csi500)"
+        },
+        {
+          "name": "start_date",
+          "type": "string",
+          "required": true,
+          "description": "Start date in YYYY-MM-DD format"
+        },
+        {
+          "name": "end_date",
+          "type": "string",
+          "required": true,
+          "description": "End date in YYYY-MM-DD format"
+        }
+      ]
+    },
+    {
+      "name": "qlib-start-exp",
+      "description": "Start a Qlib experiment",
+      "handler": "skill.py",
+      "function": "start_experiment",
+      "args": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": true,
+          "description": "Name for the experiment"
+        }
+      ]
+    }
+  ]
+}

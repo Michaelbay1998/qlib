@@ -1,0 +1,75 @@
+{
+  "name": "qlib-workflow",
+  "description": "Qlib Workflow组件技能，用于管理量化投资实验的记录和追踪",
+  "version": "1.0.0",
+  "commands": [
+    {
+      "name": "start-experiment",
+      "description": "启动一个新的Qlib实验",
+      "usage": "R.start(experiment_name='name', recorder_name='recorder', resume=False)",
+      "examples": [
+        "with R.start(experiment_name='my_experiment'): model.fit(data)",
+        "with R.start(experiment_name='test', recorder_name='run1', resume=True): continue_training()"
+      ]
+    },
+    {
+      "name": "log-params",
+      "description": "记录实验参数",
+      "usage": "R.log_params(**kwargs)",
+      "examples": [
+        "R.log_params(learning_rate=0.01, num_trees=100)",
+        "R.log_params(model_type='lightgbm', feature_selection='lasso')"
+      ]
+    },
+    {
+      "name": "log-metrics",
+      "description": "记录实验指标",
+      "usage": "R.log_metrics(step=None, **kwargs)",
+      "examples": [
+        "R.log_metrics(accuracy=0.85, step=1)",
+        "R.log_metrics(train_loss=0.2, val_loss=0.25)"
+      ]
+    },
+    {
+      "name": "save-objects",
+      "description": "保存对象到实验记录",
+      "usage": "R.save_objects(local_path=None, artifact_path=None, **kwargs)",
+      "examples": [
+        "R.save_objects(**{'model.pkl': model})",
+        "R.save_objects(local_path='predictions.csv', artifact_path='results')"
+      ]
+    },
+    {
+      "name": "load-object",
+      "description": "从实验记录加载对象",
+      "usage": "R.load_object(name)",
+      "examples": [
+        "model = R.load_object('model.pkl')",
+        "predictions = R.load_object('results/predictions.csv')"
+      ]
+    },
+    {
+      "name": "list-experiments",
+      "description": "列出所有实验",
+      "usage": "R.list_experiments()",
+      "examples": [
+        "experiments = R.list_experiments()"
+      ]
+    },
+    {
+      "name": "search-records",
+      "description": "搜索实验记录",
+      "usage": "R.search_records(experiment_ids, **kwargs)",
+      "examples": [
+        "records = R.search_records([exp_id], order_by=['metrics.accuracy DESC'])"
+      ]
+    }
+  ],
+  "imports": [
+    "from qlib.workflow import R"
+  ],
+  "prerequisites": [
+    "必须先调用 qlib.init() 初始化Qlib"
+  ],
+  "documentation": "qlib_workflow_skill.md"
+}

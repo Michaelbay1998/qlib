@@ -1,0 +1,14 @@
+{
+  "skills": [
+    {
+      "name": "qlib-helper",
+      "directory": "qlib-helper",
+      "enabled": true,
+      "commands": [
+        "qlib-init",
+        "qlib-get-data",
+        "qlib-start-exp"
+      ]
+    }
+  ]
+}

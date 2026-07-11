@@ -1,0 +1,1326 @@
+[
+  {
+    "model_key": "lightgbm",
+    "model_name": "LightGBM",
+    "factor_key": "Alpha158",
+    "pred_days": 5,
+    "ic": {
+      "IC_mean": 0.008547,
+      "IC_std": 0.230604,
+      "ICIR": 0.0371,
+      "Rank_IC_mean": -0.003218,
+      "Rank_IC_std": 0.231955,
+      "Rank_ICIR": -0.0139,
+      "IC_positive_ratio": 0.5247,
+      "n_days": 223
+    },
+    "accuracy": {
+      "overall_mean": {
+        "top_10%": 60.26,
+        "top_30%": 61.36,
+        "top_50%": 61.71,
+        "all": 61.48
+      },
+      "data_start": "2025-07-01",
+      "data_end": "2026-06-02",
+      "trading_days": 223
+    },
+    "backtest": {
+      "annualized_return": 0.1185,
+      "total_return": 0.1071,
+      "max_drawdown": -0.1797,
+      "sharpe": 0.5867,
+      "annual_volatility": 0.2401,
+      "n_trading_days": 229,
+      "n_years": 0.91
+    },
+    "factor_importance": [
+      {
+        "feature_name": "MAX60",
+        "importance": 0.028858218318695106
+      },
+      {
+        "feature_name": "CORD60",
+        "importance": 0.027603513174404015
+      },
+      {
+        "feature_name": "WVMA60",
+        "importance": 0.026976160602258468
+      },
+      {
+        "feature_name": "MIN60",
+        "importance": 0.02478042659974906
+      },
+      {
+        "feature_name": "IMXD60",
+        "importance": 0.02478042659974906
+      },
+      {
+        "feature_name": "CORR30",
+        "importance": 0.021016311166875783
+      },
+      {
+        "feature_name": "CORR60",
+        "importance": 0.020075282308657464
+      },
+      {
+        "feature_name": "QTLU60",
+        "importance": 0.018820577164366373
+      },
+      {
+        "feature_name": "CORD30",
+        "importance": 0.01819322459222083
+      },
+      {
+        "feature_name": "WVMA10",
+        "importance": 0.017879548306148057
+      },
+      {
+        "feature_name": "IMXD30",
+        "importance": 0.01631116687578419
+      },
+      {
+        "feature_name": "STD60",
+        "importance": 0.015683814303638646
+      },
+      {
+        "feature_name": "RSQR10",
+        "importance": 0.015370138017565873
+      },
+      {
+        "feature_name": "RSQR20",
+        "importance": 0.014742785445420327
+      },
+      {
+        "feature_name": "IMIN60",
+        "importance": 0.014742785445420327
+      },
+      {
+        "feature_name": "WVMA30",
+        "importance": 0.014115432873274781
+      },
+      {
+        "feature_name": "WVMA5",
+        "importance": 0.014115432873274781
+      },
+      {
+        "feature_name": "CNTN60",
+        "importance": 0.013801756587202008
+      },
+      {
+        "feature_name": "CORD20",
+        "importance": 0.013801756587202008
+      },
+      {
+        "feature_name": "STD30",
+        "importance": 0.012860727728983688
+      },
+      {
+        "feature_name": "SUMN60",
+        "importance": 0.012233375156838143
+      },
+      {
+        "feature_name": "ROC30",
+        "importance": 0.01191969887076537
+      },
+      {
+        "feature_name": "RSQR30",
+        "importance": 0.01191969887076537
+      },
+      {
+        "feature_name": "VSUMP60",
+        "importance": 0.01191969887076537
+      },
+      {
+        "feature_name": "KLEN",
+        "importance": 0.011606022584692597
+      },
+      {
+        "feature_name": "STD20",
+        "importance": 0.011606022584692597
+      },
+      {
+        "feature_name": "KLOW",
+        "importance": 0.011606022584692597
+      },
+      {
+        "feature_name": "ROC60",
+        "importance": 0.011292346298619825
+      },
+      {
+        "feature_name": "VSTD20",
+        "importance": 0.011292346298619825
+      },
+      {
+        "feature_name": "VSTD60",
+        "importance": 0.011292346298619825
+      },
+      {
+        "feature_name": "MAX5",
+        "importance": 0.011292346298619825
+      },
+      {
+        "feature_name": "IMAX60",
+        "importance": 0.010978670012547051
+      },
+      {
+        "feature_name": "CORR10",
+        "importance": 0.010978670012547051
+      },
+      {
+        "feature_name": "CORR20",
+        "importance": 0.009410288582183186
+      },
+      {
+        "feature_name": "RSQR60",
+        "importance": 0.009410288582183186
+      },
+      {
+        "feature_name": "VSTD10",
+        "importance": 0.009096612296110414
+      },
+      {
+        "feature_name": "STD5",
+        "importance": 0.009096612296110414
+      },
+      {
+        "feature_name": "LOW0",
+        "importance": 0.008469259723964869
+      },
+      {
+        "feature_name": "STD10",
+        "importance": 0.008469259723964869
+      },
+      {
+        "feature_name": "MIN5",
+        "importance": 0.008469259723964869
+      },
+      {
+        "feature_name": "VSTD30",
+        "importance": 0.008155583437892095
+      },
+      {
+        "feature_name": "QTLU30",
+        "importance": 0.008155583437892095
+      },
+      {
+        "feature_name": "CNTD10",
+        "importance": 0.007841907151819323
+      },
+      {
+        "feature_name": "CNTP10",
+        "importance": 0.0075282308657465494
+      },
+      {
+        "feature_name": "IMXD20",
+        "importance": 0.007214554579673777
+      },
+      {
+        "feature_name": "VSUMN30",
+        "importance": 0.007214554579673777
+      },
+      {
+        "feature_name": "MA60",
+        "importance": 0.007214554579673777
+      },
+      {
+        "feature_name": "CNTP60",
+        "importance": 0.006900878293601004
+      },
+      {
+        "feature_name": "VWAP0",
+        "importance": 0.006900878293601004
+      },
+      {
+        "feature_name": "ROC5",
+        "importance": 0.006900878293601004
+      },
+      {
+        "feature_name": "RESI60",
+        "importance": 0.006900878293601004
+      },
+      {
+        "feature_name": "RSQR5",
+        "importance": 0.006900878293601004
+      },
+      {
+        "feature_name": "WVMA20",
+        "importance": 0.006900878293601004
+      },
+      {
+        "feature_name": "RESI20",
+        "importance": 0.006900878293601004
+      },
+      {
+        "feature_name": "SUMP10",
+        "importance": 0.006587202007528231
+      },
+      {
+        "feature_name": "MIN20",
+        "importance": 0.006587202007528231
+      },
+      {
+        "feature_name": "RSV20",
+        "importance": 0.006587202007528231
+      },
+      {
+        "feature_name": "CORD5",
+        "importance": 0.006587202007528231
+      },
+      {
+        "feature_name": "BETA60",
+        "importance": 0.006587202007528231
+      },
+      {
+        "feature_name": "RESI10",
+        "importance": 0.006273525721455458
+      },
+      {
+        "feature_name": "BETA10",
+        "importance": 0.005959849435382685
+      },
+      {
+        "feature_name": "QTLD60",
+        "importance": 0.005959849435382685
+      },
+      {
+        "feature_name": "IMXD10",
+        "importance": 0.005959849435382685
+      },
+      {
+        "feature_name": "CNTD60",
+        "importance": 0.0056461731493099125
+      },
+      {
+        "feature_name": "SUMN10",
+        "importance": 0.0056461731493099125
+      },
+      {
+        "feature_name": "VMA5",
+        "importance": 0.0056461731493099125
+      },
+      {
+        "feature_name": "RESI30",
+        "importance": 0.0056461731493099125
+      },
+      {
+        "feature_name": "IMIN30",
+        "importance": 0.00533249686323714
+      },
+      {
+        "feature_name": "CNTN30",
+        "importance": 0.00533249686323714
+      },
+      {
+        "feature_name": "VSUMN60",
+        "importance": 0.00533249686323714
+      },
+      {
+        "feature_name": "VSUMN20",
+        "importance": 0.00533249686323714
+      },
+      {
+        "feature_name": "IMIN10",
+        "importance": 0.00533249686323714
+      },
+      {
+        "feature_name": "CORR5",
+        "importance": 0.00533249686323714
+      },
+      {
+        "feature_name": "BETA20",
+        "importance": 0.00533249686323714
+      },
+      {
+        "feature_name": "QTLU20",
+        "importance": 0.00533249686323714
+      },
+      {
+        "feature_name": "ROC20",
+        "importance": 0.00533249686323714
+      },
+      {
+        "feature_name": "IMAX30",
+        "importance": 0.005018820577164366
+      },
+      {
+        "feature_name": "VSTD5",
+        "importance": 0.005018820577164366
+      },
+      {
+        "feature_name": "CORD10",
+        "importance": 0.004705144291091593
+      },
+      {
+        "feature_name": "SUMD60",
+        "importance": 0.004705144291091593
+      },
+      {
+        "feature_name": "VMA60",
+        "importance": 0.00439146800501882
+      },
+      {
+        "feature_name": "SUMN20",
+        "importance": 0.00439146800501882
+      },
+      {
+        "feature_name": "VMA10",
+        "importance": 0.00439146800501882
+      },
+      {
+        "feature_name": "MIN30",
+        "importance": 0.00439146800501882
+      },
+      {
+        "feature_name": "KLOW2",
+        "importance": 0.00439146800501882
+      },
+      {
+        "feature_name": "VMA30",
+        "importance": 0.0040777917189460475
+      },
+      {
+        "feature_name": "MAX20",
+        "importance": 0.0040777917189460475
+      },
+      {
+        "feature_name": "RANK60",
+        "importance": 0.0040777917189460475
+      },
+      {
+        "feature_name": "RSV60",
+        "importance": 0.0040777917189460475
+      },
+      {
+        "feature_name": "SUMP60",
+        "importance": 0.0040777917189460475
+      },
+      {
+        "feature_name": "ROC10",
+        "importance": 0.0040777917189460475
+      },
+      {
+        "feature_name": "BETA5",
+        "importance": 0.0037641154328732747
+      },
+      {
+        "feature_name": "SUMD10",
+        "importance": 0.0037641154328732747
+      },
+      {
+        "feature_name": "RSV30",
+        "importance": 0.0037641154328732747
+      },
+      {
+        "feature_name": "MAX10",
+        "importance": 0.003450439146800502
+      },
+      {
+        "feature_name": "QTLD10",
+        "importance": 0.003450439146800502
+      },
+      {
+        "feature_name": "HIGH0",
+        "importance": 0.003450439146800502
+      },
+      {
+        "feature_name": "KMID2",
+        "importance": 0.003450439146800502
+      },
+      {
+        "feature_name": "VSUMD30",
+        "importance": 0.003450439146800502
+      },
+      {
+        "feature_name": "CNTD20",
+        "importance": 0.003450439146800502
+      },
+      {
+        "feature_name": "RSV5",
+        "importance": 0.003450439146800502
+      },
+      {
+        "feature_name": "VSUMD20",
+        "importance": 0.003450439146800502
+      },
+      {
+        "feature_name": "SUMN30",
+        "importance": 0.003136762860727729
+      },
+      {
+        "feature_name": "SUMP20",
+        "importance": 0.003136762860727729
+      },
+      {
+        "feature_name": "MAX30",
+        "importance": 0.003136762860727729
+      },
+      {
+        "feature_name": "QTLD5",
+        "importance": 0.003136762860727729
+      },
+      {
+        "feature_name": "VSUMP20",
+        "importance": 0.0028230865746549563
+      },
+      {
+        "feature_name": "BETA30",
+        "importance": 0.0028230865746549563
+      },
+      {
+        "feature_name": "MIN10",
+        "importance": 0.0028230865746549563
+      },
+      {
+        "feature_name": "SUMP30",
+        "importance": 0.002509410288582183
+      },
+      {
+        "feature_name": "IMIN20",
+        "importance": 0.002509410288582183
+      },
+      {
+        "feature_name": "RANK20",
+        "importance": 0.002509410288582183
+      },
+      {
+        "feature_name": "RSV10",
+        "importance": 0.00219573400250941
+      },
+      {
+        "feature_name": "RESI5",
+        "importance": 0.00219573400250941
+      },
+      {
+        "feature_name": "CNTN10",
+        "importance": 0.00219573400250941
+      },
+      {
+        "feature_name": "QTLU5",
+        "importance": 0.0018820577164366374
+      },
+      {
+        "feature_name": "VSUMD60",
+        "importance": 0.0018820577164366374
+      },
+      {
+        "feature_name": "IMIN5",
+        "importance": 0.0018820577164366374
+      },
+      {
+        "feature_name": "VSUMP30",
+        "importance": 0.0018820577164366374
+      },
+      {
+        "feature_name": "MA20",
+        "importance": 0.0018820577164366374
+      },
+      {
+        "feature_name": "IMAX20",
+        "importance": 0.0018820577164366374
+      },
+      {
+        "feature_name": "SUMN5",
+        "importance": 0.0018820577164366374
+      },
+      {
+        "feature_name": "SUMD30",
+        "importance": 0.0018820577164366374
+      },
+      {
+        "feature_name": "SUMD5",
+        "importance": 0.0018820577164366374
+      },
+      {
+        "feature_name": "IMAX10",
+        "importance": 0.0015683814303638645
+      },
+      {
+        "feature_name": "CNTP30",
+        "importance": 0.0015683814303638645
+      },
+      {
+        "feature_name": "SUMP5",
+        "importance": 0.0015683814303638645
+      },
+      {
+        "feature_name": "CNTN20",
+        "importance": 0.0015683814303638645
+      },
+      {
+        "feature_name": "KMID",
+        "importance": 0.0012547051442910915
+      },
+      {
+        "feature_name": "CNTD30",
+        "importance": 0.0012547051442910915
+      },
+      {
+        "feature_name": "SUMD20",
+        "importance": 0.0012547051442910915
+      },
+      {
+        "feature_name": "MA30",
+        "importance": 0.0012547051442910915
+      },
+      {
+        "feature_name": "MA10",
+        "importance": 0.0012547051442910915
+      },
+      {
+        "feature_name": "KUP",
+        "importance": 0.0012547051442910915
+      },
+      {
+        "feature_name": "RANK30",
+        "importance": 0.0012547051442910915
+      },
+      {
+        "feature_name": "QTLU10",
+        "importance": 0.0012547051442910915
+      },
+      {
+        "feature_name": "QTLD20",
+        "importance": 0.0009410288582183187
+      },
+      {
+        "feature_name": "KSFT",
+        "importance": 0.0009410288582183187
+      },
+      {
+        "feature_name": "OPEN0",
+        "importance": 0.0009410288582183187
+      },
+      {
+        "feature_name": "CNTN5",
+        "importance": 0.0009410288582183187
+      },
+      {
+        "feature_name": "MA5",
+        "importance": 0.0009410288582183187
+      },
+      {
+        "feature_name": "QTLD30",
+        "importance": 0.0009410288582183187
+      },
+      {
+        "feature_name": "VSUMD10",
+        "importance": 0.0006273525721455458
+      },
+      {
+        "feature_name": "VMA20",
+        "importance": 0.0006273525721455458
+      },
+      {
+        "feature_name": "VSUMD5",
+        "importance": 0.0006273525721455458
+      },
+      {
+        "feature_name": "VSUMP5",
+        "importance": 0.0006273525721455458
+      },
+      {
+        "feature_name": "CNTP5",
+        "importance": 0.0006273525721455458
+      },
+      {
+        "feature_name": "CNTP20",
+        "importance": 0.0006273525721455458
+      },
+      {
+        "feature_name": "VSUMN10",
+        "importance": 0.0003136762860727729
+      },
+      {
+        "feature_name": "KUP2",
+        "importance": 0.0003136762860727729
+      },
+      {
+        "feature_name": "IMXD5",
+        "importance": 0.0003136762860727729
+      },
+      {
+        "feature_name": "RANK10",
+        "importance": 0.0003136762860727729
+      },
+      {
+        "feature_name": "KSFT2",
+        "importance": 0.0
+      },
+      {
+        "feature_name": "IMAX5",
+        "importance": 0.0
+      },
+      {
+        "feature_name": "RANK5",
+        "importance": 0.0
+      },
+      {
+        "feature_name": "CNTD5",
+        "importance": 0.0
+      },
+      {
+        "feature_name": "VSUMN5",
+        "importance": 0.0
+      },
+      {
+        "feature_name": "VSUMP10",
+        "importance": 0.0
+      }
+    ]
+  },
+  {
+    "model_key": "xgboost",
+    "model_name": "XGBoost",
+    "factor_key": "Alpha158",
+    "pred_days": 5,
+    "ic": {
+      "IC_mean": 0.025895,
+      "IC_std": 0.231416,
+      "ICIR": 0.1119,
+      "Rank_IC_mean": 0.017593,
+      "Rank_IC_std": 0.245181,
+      "Rank_ICIR": 0.0718,
+      "IC_positive_ratio": 0.5157,
+      "n_days": 223
+    },
+    "accuracy": {
+      "overall_mean": {
+        "top_10%": 61.17,
+        "top_30%": 62.23,
+        "top_50%": 62.22,
+        "all": 61.48
+      },
+      "data_start": "2025-07-01",
+      "data_end": "2026-06-02",
+      "trading_days": 223
+    },
+    "backtest": {
+      "annualized_return": 0.325,
+      "total_return": 0.2914,
+      "max_drawdown": -0.1806,
+      "sharpe": 1.1938,
+      "annual_volatility": 0.2654,
+      "n_trading_days": 229,
+      "n_years": 0.91
+    },
+    "factor_importance": [
+      {
+        "feature_name": "KMID",
+        "importance": 0.03736352608168217
+      },
+      {
+        "feature_name": "KLEN",
+        "importance": 0.02684997978164173
+      },
+      {
+        "feature_name": "KMID2",
+        "importance": 0.02668823291548726
+      },
+      {
+        "feature_name": "KUP",
+        "importance": 0.023048928427011728
+      },
+      {
+        "feature_name": "KUP2",
+        "importance": 0.022078447230084917
+      },
+      {
+        "feature_name": "KLOW",
+        "importance": 0.020865345733926406
+      },
+      {
+        "feature_name": "KLOW2",
+        "importance": 0.020460978568540233
+      },
+      {
+        "feature_name": "KSFT",
+        "importance": 0.01981399110392236
+      },
+      {
+        "feature_name": "KSFT2",
+        "importance": 0.017387788111605337
+      },
+      {
+        "feature_name": "OPEN0",
+        "importance": 0.016740800646987464
+      },
+      {
+        "feature_name": "HIGH0",
+        "importance": 0.015770319450060657
+      },
+      {
+        "feature_name": "LOW0",
+        "importance": 0.01568944601698342
+      },
+      {
+        "feature_name": "VWAP0",
+        "importance": 0.015204205418520016
+      },
+      {
+        "feature_name": "ROC5",
+        "importance": 0.014961585119288313
+      },
+      {
+        "feature_name": "ROC10",
+        "importance": 0.014961585119288313
+      },
+      {
+        "feature_name": "ROC20",
+        "importance": 0.014395471087747675
+      },
+      {
+        "feature_name": "ROC30",
+        "importance": 0.014152850788515973
+      },
+      {
+        "feature_name": "ROC60",
+        "importance": 0.013424989890820865
+      },
+      {
+        "feature_name": "MA5",
+        "importance": 0.013263243024666397
+      },
+      {
+        "feature_name": "MA10",
+        "importance": 0.013020622725434694
+      },
+      {
+        "feature_name": "MA20",
+        "importance": 0.012778002426202993
+      },
+      {
+        "feature_name": "MA30",
+        "importance": 0.011807521229276183
+      },
+      {
+        "feature_name": "MA60",
+        "importance": 0.011645774363121714
+      },
+      {
+        "feature_name": "STD5",
+        "importance": 0.011403154063890012
+      },
+      {
+        "feature_name": "STD10",
+        "importance": 0.011241407197735543
+      },
+      {
+        "feature_name": "STD20",
+        "importance": 0.01116053376465831
+      },
+      {
+        "feature_name": "STD30",
+        "importance": 0.01116053376465831
+      },
+      {
+        "feature_name": "STD60",
+        "importance": 0.01099878689850384
+      },
+      {
+        "feature_name": "BETA5",
+        "importance": 0.010917913465426607
+      },
+      {
+        "feature_name": "BETA10",
+        "importance": 0.01075616659927214
+      },
+      {
+        "feature_name": "BETA20",
+        "importance": 0.010351799433885969
+      },
+      {
+        "feature_name": "BETA30",
+        "importance": 0.010028305701577032
+      },
+      {
+        "feature_name": "BETA60",
+        "importance": 0.010028305701577032
+      },
+      {
+        "feature_name": "RSQR5",
+        "importance": 0.00978568540234533
+      },
+      {
+        "feature_name": "RSQR10",
+        "importance": 0.009623938536190861
+      },
+      {
+        "feature_name": "RSQR20",
+        "importance": 0.00921957137080469
+      },
+      {
+        "feature_name": "RSQR30",
+        "importance": 0.008734330772341287
+      },
+      {
+        "feature_name": "RSQR60",
+        "importance": 0.008734330772341287
+      },
+      {
+        "feature_name": "RESI5",
+        "importance": 0.008249090173877881
+      },
+      {
+        "feature_name": "RESI10",
+        "importance": 0.008249090173877881
+      },
+      {
+        "feature_name": "RESI20",
+        "importance": 0.008168216740800647
+      },
+      {
+        "feature_name": "RESI30",
+        "importance": 0.008006469874646179
+      },
+      {
+        "feature_name": "RESI60",
+        "importance": 0.008006469874646179
+      },
+      {
+        "feature_name": "MAX5",
+        "importance": 0.007682976142337242
+      },
+      {
+        "feature_name": "MAX10",
+        "importance": 0.007602102709260008
+      },
+      {
+        "feature_name": "MAX20",
+        "importance": 0.007359482410028306
+      },
+      {
+        "feature_name": "MAX30",
+        "importance": 0.007278608976951072
+      },
+      {
+        "feature_name": "MAX60",
+        "importance": 0.0071168621107966035
+      },
+      {
+        "feature_name": "MIN5",
+        "importance": 0.006955115244642135
+      },
+      {
+        "feature_name": "MIN10",
+        "importance": 0.006955115244642135
+      },
+      {
+        "feature_name": "MIN20",
+        "importance": 0.006793368378487667
+      },
+      {
+        "feature_name": "MIN30",
+        "importance": 0.0067124949454104325
+      },
+      {
+        "feature_name": "MIN60",
+        "importance": 0.006631621512333198
+      },
+      {
+        "feature_name": "QTLU5",
+        "importance": 0.006631621512333198
+      },
+      {
+        "feature_name": "QTLU10",
+        "importance": 0.006550748079255964
+      },
+      {
+        "feature_name": "QTLU20",
+        "importance": 0.00646987464617873
+      },
+      {
+        "feature_name": "QTLU30",
+        "importance": 0.006389001213101497
+      },
+      {
+        "feature_name": "QTLU60",
+        "importance": 0.006389001213101497
+      },
+      {
+        "feature_name": "QTLD5",
+        "importance": 0.006308127780024262
+      },
+      {
+        "feature_name": "QTLD10",
+        "importance": 0.006227254346947028
+      },
+      {
+        "feature_name": "QTLD20",
+        "importance": 0.006227254346947028
+      },
+      {
+        "feature_name": "QTLD30",
+        "importance": 0.006146380913869794
+      },
+      {
+        "feature_name": "QTLD60",
+        "importance": 0.006146380913869794
+      },
+      {
+        "feature_name": "RANK5",
+        "importance": 0.006146380913869794
+      },
+      {
+        "feature_name": "RANK10",
+        "importance": 0.00606550748079256
+      },
+      {
+        "feature_name": "RANK20",
+        "importance": 0.00606550748079256
+      },
+      {
+        "feature_name": "RANK30",
+        "importance": 0.005822887181560857
+      },
+      {
+        "feature_name": "RANK60",
+        "importance": 0.005742013748483623
+      },
+      {
+        "feature_name": "RSV5",
+        "importance": 0.005580266882329155
+      },
+      {
+        "feature_name": "RSV10",
+        "importance": 0.00549939344925192
+      },
+      {
+        "feature_name": "RSV20",
+        "importance": 0.00549939344925192
+      },
+      {
+        "feature_name": "RSV30",
+        "importance": 0.005418520016174687
+      },
+      {
+        "feature_name": "RSV60",
+        "importance": 0.005418520016174687
+      },
+      {
+        "feature_name": "IMAX5",
+        "importance": 0.0051758997169429844
+      },
+      {
+        "feature_name": "IMAX10",
+        "importance": 0.00509502628386575
+      },
+      {
+        "feature_name": "IMAX20",
+        "importance": 0.005014152850788516
+      },
+      {
+        "feature_name": "IMAX30",
+        "importance": 0.005014152850788516
+      },
+      {
+        "feature_name": "IMAX60",
+        "importance": 0.004933279417711282
+      },
+      {
+        "feature_name": "IMIN5",
+        "importance": 0.004933279417711282
+      },
+      {
+        "feature_name": "IMIN10",
+        "importance": 0.004852405984634048
+      },
+      {
+        "feature_name": "IMIN20",
+        "importance": 0.004690659118479579
+      },
+      {
+        "feature_name": "IMIN30",
+        "importance": 0.004609785685402345
+      },
+      {
+        "feature_name": "IMIN60",
+        "importance": 0.004528912252325111
+      },
+      {
+        "feature_name": "IMXD5",
+        "importance": 0.004528912252325111
+      },
+      {
+        "feature_name": "IMXD10",
+        "importance": 0.004448038819247877
+      },
+      {
+        "feature_name": "IMXD20",
+        "importance": 0.004367165386170643
+      },
+      {
+        "feature_name": "IMXD30",
+        "importance": 0.004286291953093409
+      },
+      {
+        "feature_name": "IMXD60",
+        "importance": 0.004205418520016175
+      },
+      {
+        "feature_name": "CORR5",
+        "importance": 0.004124545086938941
+      },
+      {
+        "feature_name": "CORR10",
+        "importance": 0.0040436716538617065
+      },
+      {
+        "feature_name": "CORR20",
+        "importance": 0.003962798220784472
+      },
+      {
+        "feature_name": "CORR30",
+        "importance": 0.003881924787707238
+      },
+      {
+        "feature_name": "CORR60",
+        "importance": 0.003801051354630004
+      },
+      {
+        "feature_name": "CORD5",
+        "importance": 0.003801051354630004
+      },
+      {
+        "feature_name": "CORD10",
+        "importance": 0.0037201779215527697
+      },
+      {
+        "feature_name": "CORD20",
+        "importance": 0.0034775576223210676
+      },
+      {
+        "feature_name": "CORD30",
+        "importance": 0.0033966841892438334
+      },
+      {
+        "feature_name": "CORD60",
+        "importance": 0.003315810756166599
+      },
+      {
+        "feature_name": "CNTP5",
+        "importance": 0.003315810756166599
+      },
+      {
+        "feature_name": "CNTP10",
+        "importance": 0.003315810756166599
+      },
+      {
+        "feature_name": "CNTP20",
+        "importance": 0.003234937323089365
+      },
+      {
+        "feature_name": "CNTP30",
+        "importance": 0.003073190456934897
+      },
+      {
+        "feature_name": "CNTP60",
+        "importance": 0.002992317023857663
+      },
+      {
+        "feature_name": "CNTN5",
+        "importance": 0.00274969672462596
+      },
+      {
+        "feature_name": "CNTN10",
+        "importance": 0.00274969672462596
+      },
+      {
+        "feature_name": "CNTN20",
+        "importance": 0.0026688232915487264
+      },
+      {
+        "feature_name": "CNTN30",
+        "importance": 0.0026688232915487264
+      },
+      {
+        "feature_name": "CNTN60",
+        "importance": 0.0026688232915487264
+      },
+      {
+        "feature_name": "CNTD5",
+        "importance": 0.0026688232915487264
+      },
+      {
+        "feature_name": "CNTD10",
+        "importance": 0.0025879498584714922
+      },
+      {
+        "feature_name": "CNTD20",
+        "importance": 0.0025879498584714922
+      },
+      {
+        "feature_name": "CNTD30",
+        "importance": 0.002507076425394258
+      },
+      {
+        "feature_name": "CNTD60",
+        "importance": 0.002507076425394258
+      },
+      {
+        "feature_name": "SUMP5",
+        "importance": 0.002507076425394258
+      },
+      {
+        "feature_name": "SUMP10",
+        "importance": 0.002507076425394258
+      },
+      {
+        "feature_name": "SUMP20",
+        "importance": 0.002426202992317024
+      },
+      {
+        "feature_name": "SUMP30",
+        "importance": 0.002426202992317024
+      },
+      {
+        "feature_name": "SUMP60",
+        "importance": 0.0021835826930853217
+      },
+      {
+        "feature_name": "SUMN5",
+        "importance": 0.0021835826930853217
+      },
+      {
+        "feature_name": "SUMN10",
+        "importance": 0.0021027092600080875
+      },
+      {
+        "feature_name": "SUMN20",
+        "importance": 0.0020218358269308533
+      },
+      {
+        "feature_name": "SUMN30",
+        "importance": 0.0020218358269308533
+      },
+      {
+        "feature_name": "SUMN60",
+        "importance": 0.0018600889607763849
+      },
+      {
+        "feature_name": "SUMD5",
+        "importance": 0.0017792155276991509
+      },
+      {
+        "feature_name": "SUMD10",
+        "importance": 0.0017792155276991509
+      },
+      {
+        "feature_name": "SUMD20",
+        "importance": 0.0017792155276991509
+      },
+      {
+        "feature_name": "SUMD30",
+        "importance": 0.0016983420946219167
+      },
+      {
+        "feature_name": "SUMD60",
+        "importance": 0.0016983420946219167
+      },
+      {
+        "feature_name": "VMA5",
+        "importance": 0.0016174686615446825
+      },
+      {
+        "feature_name": "VMA10",
+        "importance": 0.0016174686615446825
+      },
+      {
+        "feature_name": "VMA20",
+        "importance": 0.0015365952284674485
+      },
+      {
+        "feature_name": "VMA30",
+        "importance": 0.0014557217953902143
+      },
+      {
+        "feature_name": "VMA60",
+        "importance": 0.001213101496158512
+      },
+      {
+        "feature_name": "VSTD5",
+        "importance": 0.0011322280630812777
+      },
+      {
+        "feature_name": "VSTD10",
+        "importance": 0.0010513546300040437
+      },
+      {
+        "feature_name": "VSTD20",
+        "importance": 0.0010513546300040437
+      },
+      {
+        "feature_name": "VSTD30",
+        "importance": 0.0010513546300040437
+      },
+      {
+        "feature_name": "VSTD60",
+        "importance": 0.0008896077638495754
+      },
+      {
+        "feature_name": "WVMA5",
+        "importance": 0.0008087343307723412
+      },
+      {
+        "feature_name": "WVMA10",
+        "importance": 0.0008087343307723412
+      },
+      {
+        "feature_name": "WVMA20",
+        "importance": 0.0007278608976951071
+      },
+      {
+        "feature_name": "WVMA30",
+        "importance": 0.0007278608976951071
+      },
+      {
+        "feature_name": "WVMA60",
+        "importance": 0.0005661140315406389
+      },
+      {
+        "feature_name": "VSUMP5",
+        "importance": 0.0005661140315406389
+      },
+      {
+        "feature_name": "VSUMP10",
+        "importance": 0.0004043671653861706
+      },
+      {
+        "feature_name": "VSUMP20",
+        "importance": 0.0004043671653861706
+      },
+      {
+        "feature_name": "VSUMP30",
+        "importance": 0.00032349373230893653
+      },
+      {
+        "feature_name": "VSUMP60",
+        "importance": 0.00032349373230893653
+      },
+      {
+        "feature_name": "VSUMN5",
+        "importance": 0.00024262029923170238
+      },
+      {
+        "feature_name": "VSUMN10",
+        "importance": 0.00024262029923170238
+      },
+      {
+        "feature_name": "VSUMN20",
+        "importance": 0.00024262029923170238
+      },
+      {
+        "feature_name": "VSUMN30",
+        "importance": 0.00016174686615446826
+      },
+      {
+        "feature_name": "VSUMN60",
+        "importance": 0.00016174686615446826
+      },
+      {
+        "feature_name": "VSUMD5",
+        "importance": 0.00016174686615446826
+      }
+    ]
+  }
+]
