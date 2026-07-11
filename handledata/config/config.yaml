@@ -1,0 +1,81 @@
+# ============================================================
+# A-Share Stock Data Processing Pipeline Configuration
+# ============================================================
+
+# === Tushare Authentication ===
+tushare:
+  # Token read from environment variable TUSHARE_TOKEN
+  # Set via: export TUSHARE_TOKEN="your_token"
+  # Register at: https://tushare.pro
+  token: "${TUSHARE_TOKEN}"
+
+# === Pipeline Mode ===
+# "init_stockcode" - Initialize stock codes: download A-share basic info → save to SQLite "股票基本资料"
+# "initial"        - Full pipeline: download all history → normalize all → dump all
+# "incremental"    - Incremental pipeline: download new → normalize+align → dump update
+# "download"       - Download only: fetch raw data from Tushare, save as CSV
+# "normalize"      - Normalize only: convert raw CSV to Qlib-format CSV
+# "dump"           - Dump only: convert normalized CSV to Qlib binary
+mode: "initial"
+
+# === Date Range (used in initial mode only) ===
+date_range:
+  start: "2010-01-01"   # Start date for full history download
+  end: null               # null = today; or specify "2026-06-20"
+
+# === Paths ===
+paths:
+  # Base directory for intermediate files (raw/ and normalized/)
+  data_root: "./data"
+  # Target Qlib binary data directory (must exist for incremental mode)
+  # qlib_dir: "../qlib/qlib_data/cn_data"
+  qlib_dir: "../qlib/qlib_data/cn_stock"
+
+# === SQLite Database ===
+sqlite:
+  # Path to the SQLite database file
+  db_path: "C:/sqlite/qlib.db"
+  # Table for storing A-share stock basic info (written by init_stockcode mode)
+  table_stock_basic: "股票基本资料"
+  # Table for reading selected stock codes (used by initial/incremental/download modes)
+  table_stock_selected: "股票自选已选"
+
+# === Download Settings ===
+download:
+  retry_count: 3               # Max retries per stock request
+  retry_delay: 0.5             # Seconds between retries
+  max_workers: 2               # Concurrent download threads (keep low for rate limit)
+  requests_per_minute: 200     # Throttle: Tushare free tier ~800 req/min
+  batch_size: 50               # Stocks per logging batch interval
+
+# === Normalize Settings ===
+normalize:
+  max_workers: 4               # ProcessPoolExecutor workers (keep low to avoid OOM)
+  batch_size: 10               # Files per batch before GC collect
+  adj_type: "qfq"              # Forward-adjusted (qfq) from Tushare pro_bar
+
+# === Dump Settings ===
+dump:
+  max_workers: 4               # ProcessPoolExecutor workers for binary dump (keep low to avoid OOM)
+  include_fields:              # Fields to include in Qlib binary output
+    - "open"
+    - "close"
+    - "high"
+    - "low"
+    - "volume"
+    - "amount"
+    - "vwap"
+    - "factor"
+    - "change"
+    - "adjclose"
+  exclude_fields:              # CSV columns excluded from binary dump
+    - "symbol"
+    - "date"
+  freq: "day"
+  file_suffix: ".csv"
+  symbol_field_name: "symbol"
+  date_field_name: "date"
+
+# === Logging ===
+logging:
+  level: "INFO"                 # DEBUG | INFO | WARNING | ERROR

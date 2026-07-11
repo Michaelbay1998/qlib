@@ -1,0 +1,225 @@
+{
+  "main": {
+    "id": "81235c7138525909",
+    "type": "split",
+    "children": [
+      {
+        "id": "472dc413be2f8837",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b0d44125824080c8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "todo/模型综合分析报告.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "模型综合分析报告"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5239588ec31747f0",
+    "type": "split",
+    "children": [
+      {
+        "id": "f59d38612501bb70",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a4e9effddcf78ff7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "5a8b2799b5d56cff",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "ec61a402086a736a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 210.50028610229492
+  },
+  "right": {
+    "id": "169ae4d152f6ea67",
+    "type": "split",
+    "children": [
+      {
+        "id": "79e82577c1ae2d29",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e86d5d6f56606dec",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "todo/Alpha158因子说明.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Alpha158因子说明 的反向链接列表"
+            }
+          },
+          {
+            "id": "d8c4fe889bb9e7a0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "todo/Alpha158因子说明.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Alpha158因子说明 的出链列表"
+            }
+          },
+          {
+            "id": "e3af523c710ed458",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "f790ac7b659735d0",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "29c8a09722c2db24",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "todo/Alpha158因子说明.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Alpha158因子说明 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "a4e9effddcf78ff7",
+  "lastOpenFiles": [
+    "todo/README.md",
+    "todo/模型综合分析报告.md",
+    "todo/模型综合分析报告.md.tmp.25232.2c64aceefb0e",
+    "todo/模型综合分析报告.md.tmp.25232.b3d16ff95147",
+    "todo/模型综合分析报告.md.tmp.25232.6e8649a3cf4e",
+    "todo/模型综合分析报告.md.tmp.25232.131f8d100af5",
+    "todo/模型综合分析报告.md.tmp.25232.dd3b806f4975",
+    "todo/cache/mlp_Alpha158_101_pred5d/factor_importance.png",
+    "todo/cache/mlp_Alpha158_101_pred5d/factor_importance.csv",
+    "todo/cache/mlp_Alpha158_101_pred5d/accuracy_analysis.json",
+    "todo/cache/mlp_Alpha158_101_pred5d/ic_decay.png",
+    "todo/cache/mlp_Alpha158_101_pred5d/ic_decay.json",
+    "todo/cache/mlp_Alpha158_101_pred5d/ic_analysis.json",
+    "todo/cache/mlp_Alpha158_101_pred5d/cumulative_return.png",
+    "todo/cache/mlp_Alpha158_101_pred5d/positions.json",
+    "todo/cache/mlp_Alpha158_pred5d/cumulative_return.png",
+    "todo/cache/catboost_Alpha158_101_pred5d/factor_importance.png",
+    "todo/cache/catboost_Alpha158_101_pred5d/ic_decay.png",
+    "todo/cache/catboost_Alpha158_101_pred5d/cumulative_return.png",
+    "todo/cache/comparison/factor_model_correlation.png",
+    "todo/cache/alstm_Alpha158_101_pred5d/factor_importance.png",
+    "todo/cache/alstm_Alpha158_101_pred5d/ic_decay.png",
+    "todo/docs/FIXED_REPORT.md",
+    "todo/docs/联合因子库使用指南.md",
+    "todo/docs/Alpha158因子计算处理链路.md",
+    "todo/docs/Alpha360因子说明.md",
+    "todo/docs/Alpha101因子说明.md",
+    "todo/docs/Alpha158因子说明.md",
+    "todo/模型综合分析报告sav.md",
+    "todo/模型综合分析报告 - 副本.md",
+    "my_work/基金组合收益差距分析.md",
+    "my_work/README.md",
+    "todo/Alpha158因子说明.md",
+    "todo/Alpha360因子说明.md",
+    "todo/联合因子库使用指南.md",
+    "README.md"
+  ]
+}
